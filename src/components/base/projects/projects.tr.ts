@@ -1,7 +1,36 @@
 export const projectsTr = [
   {
-    id: "vue-smart-loading-kit",
+    id: "golfam",
     featured: true,
+    title: "Golfam",
+    subtitle: "Bir reklam ajansının sitesinin full-stack yeniden yazımı · tek geliştirici",
+    status: "Kasım 2026'da yayında",
+    points: [],
+    caseStudy: {
+      problem:
+        "150'den fazla bilboardu olan açık hava reklam ajansı Golfam, WordPress ve WooCommerce üzerinde çalışıyordu ve sunucu yanıt süresi 2,25 sn civarındaydı. Yeni sitenin gerçek rezervasyonlara, müşteri hesaplarına ve bir personel paneline ihtiyacı vardı; indekslenmiş 300 URL'den hiçbirini kaybetmeden.",
+      built: [
+        "Üç bölümden oluşan bir Nuxt 4 + PostgreSQL uygulaması: genel katalog, müşteri paneli ve personel yönetim paneli; her biri yüklenebilir bir PWA.",
+        "Nitro üzerinde bir Node.js backend: Zod doğrulamalı 89 API rotası, SMS tek kullanımlık kod ve şifreyle giriş, iptal edilebilir oturumlar ve rol tabanlı erişim kontrolü.",
+        "Açık ve koyu temalı, genel aramalı, Celali takvimli tarih girişli ve three.js 3D hero'lu, mobil öncelikli bir RTL arayüz.",
+      ],
+      decisions: [
+        "Çift rezervasyonu yalnızca uygulama kodunda değil, doğrudan veritabanında imkânsız kıldım ve eşzamanlılık testleriyle güvenceye aldım.",
+        "Taşımanın ajansın arama trafiğine mal olmaması için indekslenmiş 300 URL'nin her birini olduğu gibi korudum.",
+        "Docker Compose ve Nginx ile yayına aldım; GitHub Actions her push'ta tüm test paketini çalıştırıyor.",
+      ],
+      results: [
+        "SSR ve önbellekleme ile sunucu yanıt süresi 2,25 sn'den 10–25 ms'ye (production build üzerinde ölçüldü).",
+        "3D hero'daki draw call sayısı aynı görsel kalitede 163'ten 44'e indi.",
+        "20 tabloluk bir PostgreSQL şeması üzerinde CI'da 360'tan fazla test.",
+      ],
+    },
+    stack: ["Nuxt 4", "TypeScript", "Node.js (Nitro)", "PostgreSQL", "Zod", "Docker", "Vitest", "Playwright"],
+    links: [],
+  },
+  {
+    id: "vue-smart-loading-kit",
+    featured: false,
     title: "Vue Smart Loading Kit",
     subtitle: "Açık kaynak Vue 3 kütüphanesi",
     points: [
@@ -22,9 +51,9 @@ export const projectsTr = [
     title: "FitPlate",
     subtitle: "Yapay zekâ destekli beslenme ve fitness paneli",
     points: [
-      "Görsel LLM'ler (Google Gemini veya Claude API) üzerinde çalışan, fotoğraftan besin değeri çıkaran bir uygulama geliştirdim; her sağlayıcı tek bir arayüzün arkasında ve API anahtarı olmadan çalışan bir demo modu var.",
+      "Görsel LLM'ler (Google Gemini veya Claude API) üzerinde çalışan, fotoğraftan besin değeri çıkaran bir uygulama geliştirdim; API anahtarı olmadan çalışan bir demo modu var.",
+      "Gemini ve Claude'u ortak bir sağlayıcı arayüzünün arkasına koydum; böylece uygulamanın geri kalanı hiçbir model API'sine bağımlı değil.",
       "Tek bir Zod şemasıyla istekleri doğruladım, arayüzü tipledim ve modelin yapılandırılmış JSON çıktısını tanımladım; API anahtarları sunucuda kalıyor.",
-      "Projeyi baştan sona Claude Code'u eşli programcı olarak kullanarak, tip kontrolleri ve testleri güvence olarak kullanıp geliştirdim.",
     ],
     stack: ["Next.js 16", "TypeScript", "Zod", "Gemini / Claude API"],
     links: [

@@ -1,14 +1,18 @@
 export const experiencesEn = [
   {
-    id: 6,
-    title: "Independent Open-Source & Product Work",
-    date: "May 2026 – Present",
-    type: "Independent",
+    id: 7,
+    title: "Full-Stack Developer — Golfam",
+    date: "Sep 2026 – Present",
+    type: "Freelance",
     points: [
-      "Built and published Vue Smart Loading Kit and new portfolio projects (see Projects), while deepening my testing practice and AI-assisted workflow.",
+      "Rebuilt an outdoor-advertising agency's WordPress/WooCommerce site (150+ billboards) as a full-stack Nuxt 4 + PostgreSQL app: a public catalogue plus a customer panel and staff admin, each an installable PWA. Sole developer, shipping on Docker Compose, Nginx and GitHub Actions CI with 360+ tests.",
+      "Designed a 20-table PostgreSQL schema and a booking engine that makes double booking impossible at the database level, backed by concurrency tests.",
+      "Built the Node.js backend on Nitro (89 API routes, Zod validation) with SMS one-time-code and password login, revocable sessions and role-based access control.",
+      "Migrated 300 indexed URLs without changing any of them, and cut server response time from 2.25 s to 10–25 ms with SSR and caching.",
+      "On the frontend: a three.js 3D hero (draw calls cut from 163 to 44), a mobile-first RTL UI, light and dark themes, global search and a Jalali date input.",
     ],
-    link: "https://github.com/navidjaberi",
-    skills: ["Vue 3", "TypeScript", "Next.js", "Vitest", "Playwright"],
+    link: "",
+    skills: ["Nuxt 4", "TypeScript", "Node.js", "PostgreSQL", "Zod", "Docker", "Nginx", "GitHub Actions"],
   },
   {
     id: 5,
@@ -30,11 +34,10 @@ export const experiencesEn = [
     type: "Part-time · Hybrid",
     points: [
       "Led frontend development of a SaaS platform for cafe and restaurant digital menus, building 3 connected Nuxt 3 apps from scratch (public site, admin panel, owner dashboard).",
-      "Planned frontend tasks, reviewed a second developer's code, and turned requirements into technical tasks with a non-technical project manager.",
+      "Planned frontend tasks with a non-technical project manager and reviewed a second developer's code, while designing the client-side data layer with the backend developer and turning Figma designs into UI flows.",
       "Built a menu editor whose changes publish right away to each venue's public menu on a separate domain, delivered as a PWA (TypeScript, Pinia, Tailwind CSS).",
-      "Designed the client-side data layer with the backend developer and turned complex Figma designs into UI flows with the designer.",
     ],
-    link: "https://qman.ir/",
+    link: "",
     skills: ["Nuxt 3", "TypeScript", "Pinia", "Tailwind CSS", "PWA", "Code Review"],
   },
   {
@@ -43,12 +46,12 @@ export const experiencesEn = [
     date: "Mar 2024 – Jun 2024",
     type: "Part-time · Remote",
     points: [
-      "Built key sections of a pre-launch women's health web app with Nuxt 3, Vuetify and Tailwind CSS, working under a senior developer in a task-based workflow.",
-      "Implemented a complex, animation-heavy UI with advanced visual effects, mobile-first and designed for non-technical users.",
+      "Built key sections of a pre-launch women's health web app with Nuxt 3 and Vuetify, working under a senior developer in a task-based workflow.",
+      "Implemented an animation-heavy, mobile-first UI with CSS animations, designed for non-technical users.",
       "Set the app up as an installable PWA, so users could add it to their home screen like a native app.",
     ],
     link: "https://mizooni.app/",
-    skills: ["Nuxt 3", "Vuetify", "Tailwind CSS", "PWA"],
+    skills: ["Nuxt 3", "Vuetify", "CSS Animations", "PWA"],
   },
   {
     id: 2,
@@ -56,12 +59,12 @@ export const experiencesEn = [
     date: "May 2023 – Jan 2024",
     type: "Full-time · On-site",
     points: [
-      "Built a nurse booking PWA with TypeScript and Tailwind CSS, with responsive, accessible flows designed for elderly and non-technical users.",
+      "Built a nurse booking PWA with React, TypeScript and Tailwind CSS, with responsive, accessible flows designed for elderly and non-technical users.",
       "Designed the app's frontend architecture and reusable component structure.",
       "Integrated the booking flows with the backend's healthcare scheduling logic.",
     ],
-    link: "http://asiasalamat.ir/",
-    skills: ["TypeScript", "Tailwind CSS", "PWA", "Accessibility"],
+    link: "",
+    skills: ["React", "TypeScript", "Tailwind CSS", "PWA", "Accessibility"],
   },
   {
     id: 1,
@@ -69,8 +72,8 @@ export const experiencesEn = [
     date: "2022 – 2023",
     type: "Full-time",
     points: [
-      "Worked largely independently, with a senior developer mentoring me on architecture decisions and reviewing my code.",
-      "Built my first Next.js project, a food ordering site with authentication, later rebuilt as Food Corner (see Projects).",
+      "Built a food ordering web app with authentication in Next.js, with a senior developer reviewing my code and mentoring me on architecture decisions.",
+      "Later rebuilt it from scratch as Food Corner (see Projects).",
     ],
     link: "",
     skills: ["React", "Next.js"],

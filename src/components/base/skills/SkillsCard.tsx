@@ -18,7 +18,7 @@ const SkillsCard: React.FC<SkillsCardProps>  = ({fill,pathD,title,viewBox}) => {
       >
         <path d={pathD} />
       </svg>
-      <p className="md:text-2xl text-xs  ">{title}</p>
+      <p className="lg:text-2xl md:text-lg text-xs">{title}</p>
     </motion.div>
   );
 };

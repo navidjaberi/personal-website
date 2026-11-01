@@ -1,6 +1,6 @@
 # Navid Jaberi — Personal Website
 
-My portfolio site: who I am, where I've worked, what I build, and how to reach me.
+My portfolio site as a full-stack engineer: who I am, where I've worked, what I build, and how to reach me.
 
 **Live:** https://navidjaberi.vercel.app
 
@@ -10,7 +10,7 @@ My portfolio site: who I am, where I've worked, what I build, and how to reach m
 - Dark and light themes that follow the system setting and can be switched by hand
 - Sections for About, Experience, Skills, Projects and Contact, with smooth scrolling between them
 - Page and scroll animations with Framer Motion, and an animated particle background
-- Downloadable resume
+- Two downloadable resumes (Full-Stack and Frontend)
 
 ## Tech stack
 

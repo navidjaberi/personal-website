@@ -49,6 +49,12 @@ export async function generateMetadata({
       type: "website",
       images: ["/img/landing.jpg"],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+      images: ["/img/landing.jpg"],
+    },
   };
 }
 export default async function LocaleLayout({

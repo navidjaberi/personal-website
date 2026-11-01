@@ -1,7 +1,36 @@
 export const projectsEn = [
   {
-    id: "vue-smart-loading-kit",
+    id: "golfam",
     featured: true,
+    title: "Golfam",
+    subtitle: "Full-stack rebuild of an advertising agency's site · sole developer",
+    status: "Launching November 2026",
+    points: [],
+    caseStudy: {
+      problem:
+        "Golfam, an outdoor-advertising agency with 150+ billboards, ran on WordPress and WooCommerce, with server responses around 2.25 s. The new site needed real bookings, customer accounts and a staff admin, without losing any of its 300 indexed URLs.",
+      built: [
+        "A Nuxt 4 + PostgreSQL app in three parts: a public catalogue, a customer panel and a staff admin, each an installable PWA.",
+        "A Node.js backend on Nitro: 89 API routes with Zod validation, SMS one-time-code and password login, revocable sessions and role-based access control.",
+        "A mobile-first RTL interface with light and dark themes, global search, a Jalali date input and a three.js 3D hero.",
+      ],
+      decisions: [
+        "Made double booking impossible in the database itself, not just in app code, and covered it with concurrency tests.",
+        "Kept every one of the 300 indexed URLs exactly as it was, so the move wouldn't cost the agency its search traffic.",
+        "Shipped on Docker Compose and Nginx, with GitHub Actions running the full test suite on every push.",
+      ],
+      results: [
+        "Server response time down from 2.25 s to 10–25 ms with SSR and caching (measured on a production build).",
+        "Draw calls in the 3D hero cut from 163 to 44 at the same visual detail.",
+        "360+ tests in CI over a 20-table PostgreSQL schema.",
+      ],
+    },
+    stack: ["Nuxt 4", "TypeScript", "Node.js (Nitro)", "PostgreSQL", "Zod", "Docker", "Vitest", "Playwright"],
+    links: [],
+  },
+  {
+    id: "vue-smart-loading-kit",
+    featured: false,
     title: "Vue Smart Loading Kit",
     subtitle: "Open-source Vue 3 library",
     points: [
@@ -22,9 +51,9 @@ export const projectsEn = [
     title: "FitPlate",
     subtitle: "AI nutrition & fitness dashboard",
     points: [
-      "Built a photo-to-nutrition app on vision LLMs (Google Gemini or Claude API), with each provider behind one interface and a demo mode that runs without an API key.",
+      "Built a photo-to-nutrition app on vision LLMs (Google Gemini or Claude API), with a demo mode that runs without an API key.",
+      "Put Gemini and Claude behind one shared provider interface, so the rest of the app never depends on a specific model API.",
       "Used one Zod schema to validate requests, type the UI and define the model's structured JSON output, keeping API keys on the server.",
-      "Built it end to end with Claude Code as a pair programmer, using type checks and tests as guardrails.",
     ],
     stack: ["Next.js 16", "TypeScript", "Zod", "Gemini / Claude API"],
     links: [

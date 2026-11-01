@@ -52,11 +52,38 @@ const Projects = () => {
             <p className="md:text-sm text-xs opacity-60 mt-1">
               {project.subtitle}
             </p>
-            <ul className="md:text-base text-sm mt-4 leading-7 list-disc ps-5 space-y-1">
-              {project.points.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
+            {project.status && (
+              <p className="inline-block md:text-sm text-xs mt-2 px-3 py-0.5 rounded-3xl border border-lightPrimary text-lightPrimary dark:border-darkSecondary dark:text-darkSecondary">
+                {project.status}
+              </p>
+            )}
+            {project.points.length > 0 && (
+              <ul className="md:text-base text-sm mt-4 leading-7 list-disc ps-5 space-y-1">
+                {project.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            )}
+            {project.caseStudy && (
+              <div className="md:text-base text-sm leading-7">
+                <h4 className="font-semibold mt-4 text-lightPrimary dark:text-darkSecondary">
+                  {t("problem")}
+                </h4>
+                <p className="mt-1">{project.caseStudy.problem}</p>
+                {(["built", "decisions", "results"] as const).map((section) => (
+                  <div key={section}>
+                    <h4 className="font-semibold mt-4 text-lightPrimary dark:text-darkSecondary">
+                      {t(section)}
+                    </h4>
+                    <ul className="mt-1 list-disc ps-5 space-y-1">
+                      {project.caseStudy[section].map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
             <div className="mt-4" dir="ltr">
               {project.stack.map((item) => (
                 <span
@@ -67,6 +94,7 @@ const Projects = () => {
                 </span>
               ))}
             </div>
+            {project.links.length > 0 && (
             <div className="flex flex-wrap gap-3 mt-5">
               {project.links.map((link) => (
                 <Link
@@ -80,6 +108,7 @@ const Projects = () => {
                 </Link>
               ))}
             </div>
+            )}
           </motion.div>
         ))}
       </div>

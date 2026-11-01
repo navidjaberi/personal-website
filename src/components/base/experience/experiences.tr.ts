@@ -1,14 +1,18 @@
 export const experiencesTr = [
   {
-    id: 6,
-    title: "Bağımsız Açık Kaynak ve Ürün Çalışmaları",
-    date: "Mayıs 2026 – Günümüz",
-    type: "Bağımsız",
+    id: 7,
+    title: "Full-Stack Geliştirici — Golfam",
+    date: "Eylül 2026 – Günümüz",
+    type: "Serbest",
     points: [
-      "Vue Smart Loading Kit'i ve yeni portfolyo projelerini (bkz. Projeler) geliştirip yayınladım; bu sırada test pratiğimi ve yapay zekâ destekli çalışma düzenimi derinleştirdim.",
+      "Bir açık hava reklam ajansının WordPress/WooCommerce sitesini (150'den fazla bilboard) full-stack bir Nuxt 4 + PostgreSQL uygulaması olarak yeniden yazdım: genel katalog, müşteri paneli ve personel yönetim paneli; her biri yüklenebilir bir PWA. Tek geliştiriciydim; Docker Compose, Nginx ve 360'tan fazla test çalıştıran GitHub Actions CI ile teslim ettim.",
+      "20 tabloluk bir PostgreSQL şeması ve çift rezervasyonu doğrudan veritabanı seviyesinde imkânsız kılan, eşzamanlılık testleriyle desteklenen bir rezervasyon motoru tasarladım.",
+      "Nitro üzerinde Node.js backend'ini geliştirdim (Zod doğrulamalı 89 API rotası): SMS tek kullanımlık kod ve şifreyle giriş, iptal edilebilir oturumlar ve rol tabanlı erişim kontrolü.",
+      "İndekslenmiş 300 URL'yi hiçbirini değiştirmeden taşıdım ve SSR ile önbellekleme sayesinde sunucu yanıt süresini 2,25 sn'den 10–25 ms'ye düşürdüm.",
+      "Frontend'de: three.js ile 3D hero (draw call sayısı 163'ten 44'e), mobil öncelikli RTL arayüz, açık ve koyu tema, genel arama ve Celali takvimli tarih girişi.",
     ],
-    link: "https://github.com/navidjaberi",
-    skills: ["Vue 3", "TypeScript", "Next.js", "Vitest", "Playwright"],
+    link: "",
+    skills: ["Nuxt 4", "TypeScript", "Node.js", "PostgreSQL", "Zod", "Docker", "Nginx", "GitHub Actions"],
   },
   {
     id: 5,
@@ -34,7 +38,7 @@ export const experiencesTr = [
       "Değişiklikleri her mekânın ayrı bir alan adındaki genel menüsüne anında yayınlanan bir menü düzenleyici geliştirdim ve PWA olarak sundum (TypeScript, Pinia, Tailwind CSS).",
       "İstemci tarafı veri katmanını backend geliştiricisiyle birlikte tasarladım ve karmaşık Figma tasarımlarını tasarımcıyla birlikte arayüz akışlarına dönüştürdüm.",
     ],
-    link: "https://qman.ir/",
+    link: "",
     skills: ["Nuxt 3", "TypeScript", "Pinia", "Tailwind CSS", "PWA", "Code Review"],
   },
   {
@@ -56,12 +60,12 @@ export const experiencesTr = [
     date: "Mayıs 2023 – Ocak 2024",
     type: "Tam zamanlı · Ofiste",
     points: [
-      "Yaşlı ve teknik olmayan kullanıcılar için tasarlanmış duyarlı ve erişilebilir akışlara sahip bir hemşire randevu PWA'sını TypeScript ve Tailwind CSS ile geliştirdim.",
+      "Yaşlı ve teknik olmayan kullanıcılar için tasarlanmış duyarlı ve erişilebilir akışlara sahip bir hemşire randevu PWA'sını React, TypeScript ve Tailwind CSS ile geliştirdim.",
       "Uygulamanın frontend mimarisini ve yeniden kullanılabilir bileşen yapısını tasarladım.",
       "Randevu akışlarını backend'deki sağlık hizmeti planlama mantığıyla entegre ettim.",
     ],
-    link: "http://asiasalamat.ir/",
-    skills: ["TypeScript", "Tailwind CSS", "PWA", "Accessibility"],
+    link: "",
+    skills: ["React", "TypeScript", "Tailwind CSS", "PWA", "Accessibility"],
   },
   {
     id: 1,

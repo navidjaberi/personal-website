@@ -1,7 +1,7 @@
 "use client"
 import { motion, useAnimate } from "framer-motion";
 import { useEffect } from "react";
-const text = "NAVID JABERI FRONTEND DEVELOPER ";
+const text = "NAVID JABERI FULL-STACK ENGINEER ";
 const characters = text.split("");
 export default function Loading() {
   const radius = 80;

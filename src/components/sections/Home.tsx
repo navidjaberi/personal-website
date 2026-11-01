@@ -122,7 +122,7 @@ const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
             >
               <motion.a
                 className="inline-flex items-center justify-center text-sm md:text-lg px-4 py-1 rounded-3xl font-medium shadow-md border border-lightPrimary bg-lightPrimary text-white dark:bg-white dark:text-black dark:border-white"
-                href="/resume/Navid-jaberi-international.pdf"
+                href="/resume/Navid-Jaberi-Resume-FullStack.pdf"
                 download
                 {...hoverTap}
               >

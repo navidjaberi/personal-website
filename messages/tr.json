@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Navid Jaberi | Frontend Mühendisi (Vue.js / Nuxt)",
-    "description": "Hızlı ve erişilebilir web uygulamaları geliştirmede 4 yılı aşkın deneyime sahip frontend mühendisi Navid Jaberi. Deneyim, açık kaynak projeler, yetenekler ve özgeçmiş."
+    "title": "Navid Jaberi | Full-Stack Mühendisi (Vue · React · Node.js · PostgreSQL)",
+    "description": "Vue, Nuxt ve React ile, arkalarındaki Node.js ve PostgreSQL ile birlikte gerçek web uygulamaları geliştirmede 4 yılı aşkın deneyime sahip full-stack mühendisi Navid Jaberi. Projeler, deneyim ve özgeçmiş."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -12,22 +12,23 @@
     "contact": "İletişim"
   },
   "hero": {
-    "role": "Frontend Mühendisi",
-    "stack": "Vue.js / Nuxt / React / Next.js",
-    "location": "Tahran, İran / Gazimağusa, Kıbrıs",
-    "description": "Hızlı, erişilebilir ve iyi test edilmiş web arayüzleri geliştiriyorum; bir ürünün frontend tarafının sorumluluğunu üstlenebileceğim bir ekip arıyorum.",
+    "role": "Full-Stack Mühendisi",
+    "stack": "Vue · React · Node.js · PostgreSQL",
+    "location": "Tahran, İran (UTC+3:30) · Uzaktan çalışmaya açık",
+    "description": "Web uygulamalarını baştan sona geliştiriyorum; Vue ve React arayüzlerinden arkalarındaki Node.js ve PostgreSQL'e kadar. Teslim ettiğim her şeyi test ediyorum.",
     "cv": "CV'yi İndir",
     "contact": "İletişime Geç"
   },
   "about": {
     "title": "Hakkımda",
-    "description": "Ben Navid Jaberi; SaaS platformlarından dahili araçlara ve SEO odaklı sitelere kadar gerçek web uygulamaları geliştirmede 4 yılı aşkın deneyime sahip bir frontend mühendisiyim. En son Dongi'de bir Scrum ekibinde tam zamanlı çalıştım.\n\nFrontend'i yapılandırılmış bir yol haritasını adım adım izleyerek öğrendim ve hâlâ böyle çalışıyorum: teslim ettiğim her şeyi test ediyorum ve yeni araçları erkenden öğreniyorum. En iyi örneği, npm'de yayınladığım ve mutasyon testiyle doğrulanan açık kaynak kütüphanem Vue Smart Loading Kit. Günlük işimde Claude Code, Codex ve Copilot gibi yapay zekâ araçlarını da kullanıyorum; çıktılarını testler ve tipler kontrol ediyor.\n\nAna uzmanlığım TypeScript, Pinia ve Tailwind CSS ile birlikte Vue 3 ve Nuxt; React ve Next.js ile de çalışıyorum, bu site de Next.js ile yapıldı. Kullanıcıların hissettiği ama nadiren gördüğü şeyleri önemsiyorum: erişilebilirlik, Core Web Vitals, teknik SEO ve RTL ile çok dilli arayüzler.\n\nPsikoloji lisans derecem var; bu, geliştirdiğim ürünleri kullanan insanlara bakışımı hâlâ şekillendiriyor. Farsça (ana dil), İngilizce (ileri) ve Türkçe (temel) konuşuyorum.\n\nBir ürünün frontend tarafının sorumluluğunu üstlenebileceğim ve gelişmeye devam edebileceğim bir ekip arıyorum."
+    "description": "Ben Navid Jaberi; güçlü bir frontend temeline sahip bir full-stack mühendisiyim. 4 yılı aşkın süredir Vue, Nuxt ve React ile SaaS platformlarından dahili araçlara ve SEO odaklı sitelere kadar gerçek web uygulamaları geliştiriyorum; bunların çoğunu uzaktan çalışan ekiplerle yaptım.\n\nEn son, bir reklam ajansının WordPress sitesini tek geliştirici olarak full-stack bir Nuxt 4 uygulaması şeklinde yeniden yazdım. Bu iş beni arayüzün çok ötesine taşıdı: PostgreSQL üzerinde bir rezervasyon motoru, rol tabanlı kimlik doğrulama, Docker ile production ortamı ve CI'da 360'tan fazla test. Beni frontend'den full-stack'e taşıyan proje bu oldu ve backend tarafında derinleşmeye devam ediyorum.\n\nAyrıca npm'deki açık kaynak Vue 3 kütüphanem Vue Smart Loading Kit'i sürdürüyorum; birim, tarayıcı ve mutasyon testleriyle destekleniyor. Claude Code, Codex ve Copilot gibi yapay zekâ araçlarını her gün kullanıyorum; çıktılarını testler ve tipler kontrol ediyor.\n\nKullanıcıların hissettiği ama nadiren gördüğü şeyleri önemsiyorum: erişilebilirlik, Core Web Vitals, teknik SEO ve RTL ile çok dilli arayüzler. Bu site Next.js ile yapıldı.\n\nPsikoloji lisans derecem var; bu, geliştirdiğim ürünleri kullanan insanlara bakışımı hâlâ şekillendiriyor. Farsça (ana dil), İngilizce (ileri) ve Türkçe (temel) konuşuyorum.\n\nŞimdilik uzaktan, backend'de daha fazla sorumluluk alabileceğim bir full-stack rol arıyorum."
   },
   "contact": {
     "title": "İletişim",
     "thanks": "Ziyaret ettiğiniz için teşekkürler!",
-    "description": "Yeni frontend rollerine açığım. Bana en hızlı e-postayla ulaşabilir ya da LinkedIn'den mesaj atabilirsiniz.",
-    "cv": "CV'yi İndir"
+    "description": "Şimdilik uzaktan full-stack rollere açığım. Bana en hızlı e-postayla ulaşabilir ya da LinkedIn'den mesaj atabilirsiniz.",
+    "cvFullStack": "Full-Stack CV",
+    "cvFrontend": "Frontend CV"
   },
   "experiences": {
     "more": "Daha fazla",
@@ -38,16 +39,21 @@
     "featured": "Öne Çıkan",
     "demo": "Canlı demo",
     "github": "GitHub",
-    "npm": "npm"
+    "npm": "npm",
+    "problem": "Sorun",
+    "built": "Ne geliştirdim",
+    "decisions": "Önemli kararlar",
+    "results": "Sonuçlar"
   },
   "skills": {
-    "frontend": "Ana uzmanlık",
-    "alsoWorkedWith": "Ayrıca deneyimli olduğum",
-    "ui": "Arayüz ve Stil",
-    "architecture": "Mimari",
-    "quality": "Web Kalitesi",
+    "languages": "Diller",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Veritabanları",
+    "devops": "DevOps",
     "testing": "Test",
-    "data": "Veri ve API",
+    "web": "Web Platformu",
+    "ui": "Arayüz ve Stil",
     "tooling": "Araçlar",
     "ai": "Yapay Zekâ Destekli Geliştirme"
   }
