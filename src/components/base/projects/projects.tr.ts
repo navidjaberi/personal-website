@@ -5,6 +5,17 @@ export const projectsTr = [
     title: "Golfam",
     subtitle: "Bir reklam ajansının sitesinin full-stack yeniden yazımı · tek geliştirici",
     status: "Kasım 2026'da yayında",
+    stats: [
+      { to: 360, suffix: "+", label: "CI'da test" },
+      { from: 2250, to: 25, suffix: " ms", done: "10–25 ms", label: "sunucu yanıt süresi, önce 2,25 sn" },
+      { to: 89, label: "API rotası" },
+      { from: 163, to: 44, label: "3D hero'da draw call, önce 163" },
+    ],
+    billboard: [
+      { title: "Golfam", subtitle: "150'den fazla bilboard, full-stack bir Nuxt 4 uygulaması olarak yeniden yazıldı" },
+      { title: "2,25 sn → 10–25 ms", subtitle: "SSR ve önbellekleme ile sunucu yanıt süresi" },
+      { title: "360+ test", subtitle: "20 PostgreSQL tablosu, 89 API rotası, çift rezervasyon yok" },
+    ],
     points: [],
     caseStudy: {
       problem:

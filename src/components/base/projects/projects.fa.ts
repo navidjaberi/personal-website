@@ -5,6 +5,17 @@ export const projectsFa = [
     title: "Golfam",
     subtitle: "بازسازی فول‌استک سایت یک آژانس تبلیغاتی · تنها توسعه‌دهنده",
     status: "راه‌اندازی در آبان ۱۴۰۵",
+    stats: [
+      { to: 360, suffix: "+", label: "تست در CI" },
+      { from: 2250, to: 25, suffix: " ms", done: "۱۰–۲۵ ms", label: "زمان پاسخ سرور، قبلاً ۲٫۲۵ ثانیه" },
+      { to: 89, label: "مسیر API" },
+      { from: 163, to: 44, label: "draw call در هیروی سه‌بعدی، قبلاً ۱۶۳" },
+    ],
+    billboard: [
+      { title: "گلفام", subtitle: "بیش از ۱۵۰ بیلبورد، بازسازی‌شده با Nuxt 4 به‌صورت فول‌استک" },
+      { title: "۱۰ تا ۲۵ میلی‌ثانیه", subtitle: "زمان پاسخ سرور با SSR و کش؛ قبلاً ۲٫۲۵ ثانیه" },
+      { title: "بیش از ۳۶۰ تست", subtitle: "۲۰ جدول PostgreSQL، ۸۹ مسیر API، بدون رزرو تکراری" },
+    ],
     points: [],
     caseStudy: {
       problem:

@@ -13,7 +13,7 @@ import Loading from "@/src/components/SplashScreen";
 import { AnimatePresence } from "framer-motion";
 import { motion } from "framer-motion";
 // -------------------- DYNAMIC IMPORTS --------------------
-const Particles = dynamic(() => import("@/src/components/particlesbg"), {
+const Background3D = dynamic(() => import("@/src/components/fx/Background3D"), {
   ssr: false,
 });
 // -------------------- MAIN APP --------------------
@@ -108,7 +108,7 @@ function App() {
         {/* ---------------- APP ---------------- */}
         <Header ready={appReady} />
 
-        <Particles />
+        <Background3D />
 
         <section id="home">
           <Home ready={appReady} onHeroLoaded={() => setHeroReady(true)} />

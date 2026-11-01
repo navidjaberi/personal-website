@@ -5,6 +5,17 @@ export const projectsEn = [
     title: "Golfam",
     subtitle: "Full-stack rebuild of an advertising agency's site · sole developer",
     status: "Launching November 2026",
+    stats: [
+      { to: 360, suffix: "+", label: "tests in CI" },
+      { from: 2250, to: 25, suffix: " ms", done: "10–25 ms", label: "server response, down from 2.25 s" },
+      { to: 89, label: "API routes" },
+      { from: 163, to: 44, label: "draw calls in the 3D hero, down from 163" },
+    ],
+    billboard: [
+      { title: "Golfam", subtitle: "150+ billboards, rebuilt as a full-stack Nuxt 4 app" },
+      { title: "2.25 s → 10–25 ms", subtitle: "Server response time with SSR and caching" },
+      { title: "360+ tests", subtitle: "20 PostgreSQL tables, 89 API routes, no double bookings" },
+    ],
     points: [],
     caseStudy: {
       problem:

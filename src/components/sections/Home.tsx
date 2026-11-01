@@ -10,6 +10,8 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useLocale } from "next-intl";
 import { ArrowDownTrayIcon } from "@heroicons/react/24/outline";
+import TiltCard from "@/src/components/fx/TiltCard";
+import Magnetic from "@/src/components/fx/Magnetic";
 type HomeProps = {
   ready?: boolean;
   onHeroLoaded?: () => void;
@@ -120,6 +122,7 @@ const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
               animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
               transition={{ duration: 0.8, delay: 0.4, ease }}
             >
+              <Magnetic>
               <motion.a
                 className="inline-flex items-center justify-center text-sm md:text-lg px-4 py-1 rounded-3xl font-medium shadow-md border border-lightPrimary bg-lightPrimary text-white dark:bg-white dark:text-black dark:border-white"
                 href="/resume/Navid-Jaberi-Resume-FullStack.pdf"
@@ -129,6 +132,8 @@ const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
                 <ArrowDownTrayIcon className="w-4 h-4 me-2 shrink-0" />
                 {t("cv")}
               </motion.a>
+              </Magnetic>
+              <Magnetic>
               <motion.button
                 className="inline-flex items-center justify-center border text-sm md:text-lg px-4 py-1 rounded-3xl bg-lightSecondary border-lightPrimary dark:bg-transparent dark:text-darkSecondary dark:border-darkSecondary"
                 onClick={contactHandler}
@@ -136,6 +141,7 @@ const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
               >
                 {t("contact")}
               </motion.button>
+              </Magnetic>
             </motion.div>
           </motion.div>
         </div>
@@ -149,6 +155,7 @@ const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
             }
             transition={{ duration: 1, ease }}
           >
+            <TiltCard max={5}>
             <Image
               priority
               placeholder="blur"
@@ -165,6 +172,7 @@ const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
                   : {}
               }
             />
+            </TiltCard>
           </motion.div>
         </div>
       </div>
