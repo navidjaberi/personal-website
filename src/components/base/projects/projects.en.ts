@@ -8,7 +8,7 @@ export const projectsEn = [
     points: [],
     caseStudy: {
       problem:
-        "Golfam, an outdoor-advertising agency with 150+ billboards, ran on WordPress and WooCommerce, with server responses around 2.25 s. The new site needed real bookings, customer accounts and a staff admin, without losing any of its 300 indexed URLs.",
+        "Golfam, an outdoor-advertising agency with 150+ billboards, ran on WordPress and WooCommerce, with server responses around 2.25 s. The new site needed online bookings, customer accounts and a staff admin, without losing any of its 300 indexed URLs.",
       built: [
         "A Nuxt 4 + PostgreSQL app in three parts: a public catalogue, a customer panel and a staff admin, each an installable PWA.",
         "A Node.js backend on Nitro: 89 API routes with Zod validation, SMS one-time-code and password login, revocable sessions and role-based access control.",

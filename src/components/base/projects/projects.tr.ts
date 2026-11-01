@@ -8,7 +8,7 @@ export const projectsTr = [
     points: [],
     caseStudy: {
       problem:
-        "150'den fazla bilboardu olan açık hava reklam ajansı Golfam, WordPress ve WooCommerce üzerinde çalışıyordu ve sunucu yanıt süresi 2,25 sn civarındaydı. Yeni sitenin gerçek rezervasyonlara, müşteri hesaplarına ve bir personel paneline ihtiyacı vardı; indekslenmiş 300 URL'den hiçbirini kaybetmeden.",
+        "150'den fazla bilboardu olan açık hava reklam ajansı Golfam, WordPress ve WooCommerce üzerinde çalışıyordu ve sunucu yanıt süresi 2,25 sn civarındaydı. Yeni sitenin çevrim içi rezervasyonlara, müşteri hesaplarına ve bir personel paneline ihtiyacı vardı; indekslenmiş 300 URL'den hiçbirini kaybetmeden.",
       built: [
         "Üç bölümden oluşan bir Nuxt 4 + PostgreSQL uygulaması: genel katalog, müşteri paneli ve personel yönetim paneli; her biri yüklenebilir bir PWA.",
         "Nitro üzerinde bir Node.js backend: Zod doğrulamalı 89 API rotası, SMS tek kullanımlık kod ve şifreyle giriş, iptal edilebilir oturumlar ve rol tabanlı erişim kontrolü.",
