@@ -15,6 +15,18 @@ export const experiencesFa = [
     skills: ["Nuxt 4", "TypeScript", "Node.js", "PostgreSQL", "Zod", "Docker", "Nginx", "GitHub Actions"],
   },
   {
+    id: 6,
+    title: "توسعه‌ی متن‌باز و بک‌اند",
+    date: "خرداد ۱۴۰۵ – مرداد ۱۴۰۵",
+    type: "مستقل",
+    points: [
+      "کتابخانه‌ی متن‌باز Vue Smart Loading Kit را برای Vue 3 ساختم و روی npm منتشر کردم (بخش پروژه‌ها).",
+      "توسعه‌ی بک‌اند را با Node.js، PostgreSQL و Docker یاد گرفتم و بعد در بازسازی Golfam به کار بردم.",
+    ],
+    link: "https://github.com/navidjaberi",
+    skills: ["Vue 3", "TypeScript", "Node.js", "PostgreSQL", "Docker", "Vitest"],
+  },
+  {
     id: 5,
     title: "توسعه‌دهنده فرانت‌اند — Dongi",
     date: "آبان ۱۴۰۴ – اردیبهشت ۱۴۰۵",

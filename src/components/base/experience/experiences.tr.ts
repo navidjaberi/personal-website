@@ -15,6 +15,18 @@ export const experiencesTr = [
     skills: ["Nuxt 4", "TypeScript", "Node.js", "PostgreSQL", "Zod", "Docker", "Nginx", "GitHub Actions"],
   },
   {
+    id: 6,
+    title: "Açık Kaynak ve Backend Geliştirme",
+    date: "Haziran 2026 – Ağustos 2026",
+    type: "Bağımsız",
+    points: [
+      "Açık kaynaklı bir Vue 3 kütüphanesi olan Vue Smart Loading Kit'i geliştirip npm'de yayınladım (bkz. Projeler).",
+      "Node.js, PostgreSQL ve Docker ile backend geliştirmeyi öğrendim, ardından bunu Golfam projesinde uyguladım.",
+    ],
+    link: "https://github.com/navidjaberi",
+    skills: ["Vue 3", "TypeScript", "Node.js", "PostgreSQL", "Docker", "Vitest"],
+  },
+  {
     id: 5,
     title: "Frontend Geliştirici — Dongi",
     date: "Kasım 2025 – Mayıs 2026",
