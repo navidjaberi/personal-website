@@ -63,23 +63,23 @@ const Contact = () => {
             <Magnetic>
             <motion.a
               className="inline-flex items-center justify-center text-xs md:text-base px-6 py-2 rounded-3xl font-medium shadow-md transition-colors bg-lightPrimary text-white dark:bg-white dark:text-black hover:bg-opacity-90 border border-transparent"
-              href="/resume/Navid-Jaberi-Resume-FullStack.pdf"
-              download
-              {...hoverTap}
-            >
-              <ArrowDownTrayIcon className="w-4 h-4 me-2 shrink-0" />
-              {t("cvFullStack")}
-            </motion.a>
-            </Magnetic>
-            <Magnetic>
-            <motion.a
-              className="inline-flex items-center justify-center text-xs md:text-base px-6 py-2 rounded-3xl font-medium shadow-md transition-colors border border-lightPrimary text-lightPrimary dark:border-darkSecondary dark:text-darkSecondary hover:bg-lightPrimary/5 dark:hover:bg-white/5"
               href="/resume/Navid-Jaberi-Resume-Frontend.pdf"
               download
               {...hoverTap}
             >
               <ArrowDownTrayIcon className="w-4 h-4 me-2 shrink-0" />
               {t("cvFrontend")}
+            </motion.a>
+            </Magnetic>
+            <Magnetic>
+            <motion.a
+              className="inline-flex items-center justify-center text-xs md:text-base px-6 py-2 rounded-3xl font-medium shadow-md transition-colors border border-lightPrimary text-lightPrimary dark:border-darkSecondary dark:text-darkSecondary hover:bg-lightPrimary/5 dark:hover:bg-white/5"
+              href="/resume/Navid-Jaberi-Resume-FullStack.pdf"
+              download
+              {...hoverTap}
+            >
+              <ArrowDownTrayIcon className="w-4 h-4 me-2 shrink-0" />
+              {t("cvFullStack")}
             </motion.a>
             </Magnetic>
           </div>

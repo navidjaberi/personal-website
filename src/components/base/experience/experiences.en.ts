@@ -5,13 +5,13 @@ export const experiencesEn = [
     date: "Sep 2026 – Present",
     type: "Freelance",
     points: [
-      "Rebuilt an outdoor-advertising agency's WordPress/WooCommerce site (150+ billboards) as a full-stack Nuxt 4 + PostgreSQL app: a public catalogue plus a customer panel and staff admin, each an installable PWA. Sole developer, shipping on Docker Compose, Nginx and GitHub Actions CI with 360+ tests.",
-      "Designed a 20-table PostgreSQL schema and a booking engine that makes double booking impossible at the database level, backed by concurrency tests.",
-      "Built the Node.js backend on Nitro (89 API routes, Zod validation) with SMS one-time-code and password login, revocable sessions and role-based access control.",
-      "Migrated 300 indexed URLs without changing any of them, and cut server response time from 2.25 s to 10–25 ms with SSR and caching.",
+      "Delivered Golfam’s commercial Nuxt 4 platform as the sole developer: a public billboard catalogue, installable customer and staff apps, and a booking workflow backed by Nitro and PostgreSQL. Deployed it with Docker Compose and Nginx, with CI in GitHub Actions.",
       "On the frontend: a three.js 3D hero (draw calls cut from 163 to 44), a mobile-first RTL UI, light and dark themes, global search and a Jalali date input.",
+      "Built the Node.js backend on Nitro (89 API routes, Zod validation) with SMS one-time-code and password login, revocable sessions and role-based access control.",
+      "Used a PostgreSQL exclusion constraint to prevent overlapping confirmed bookings for the same billboard face. Covered the booking flow with concurrency tests.",
+      "Preserved access to legacy WordPress pages during the Nuxt migration, using redirects where needed.",
     ],
-    link: "",
+    link: "https://golfamagency.ir/",
     skills: ["Nuxt 4", "TypeScript", "Node.js", "PostgreSQL", "Zod", "Docker", "Nginx", "GitHub Actions"],
   },
   {

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Navid Jaberi | Full-Stack Mühendisi (Vue · React · Node.js · PostgreSQL)",
-    "description": "Vue, Nuxt ve React ile, arkalarındaki Node.js ve PostgreSQL ile birlikte gerçek web uygulamaları geliştirmede 4 yılı aşkın deneyime sahip full-stack mühendisi Navid Jaberi. Projeler, deneyim ve özgeçmiş."
+    "title": "Navid Jaberi | Frontend Mühendisi · Vue ve Nuxt",
+    "description": "Ağırlıklı olarak Vue ve Nuxt ile 4 yılı aşkın profesyonel deneyime sahip frontend mühendisi. React ve Next.js deneyimi ve Golfam projesinde uygulamalı backend tecrübesi."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -9,24 +9,31 @@
     "experiences": "Deneyimler",
     "projects": "Projeler",
     "skills": "Yetenekler",
-    "contact": "İletişim"
+    "contact": "İletişim",
+    "skipToContent": "Ana içeriğe geç",
+    "primaryNavigation": "Ana gezinme",
+    "menu": "Menü",
+    "toggleTheme": "Temayı değiştir",
+    "changeLanguage": "Dili değiştir",
+    "scrollToTop": "Sayfanın başına dön"
   },
   "hero": {
-    "role": "Full-Stack Mühendisi",
-    "stack": "Vue · React · Node.js · PostgreSQL",
+    "name": "Navid Jaberi",
+    "role": "Frontend Mühendisi",
+    "stack": "Vue · Nuxt · TypeScript · React · Next.js",
     "location": "Tahran, İran (UTC+3:30) · Uzaktan çalışmaya açık",
-    "description": "Web uygulamalarını baştan sona geliştiriyorum; Vue ve React arayüzlerinden arkalarındaki Node.js ve PostgreSQL'e kadar. Teslim ettiğim her şeyi test ediyorum.",
-    "cv": "CV'yi İndir",
+    "description": "Ağırlıklı olarak Vue ve Nuxt ile 4 yılı aşkın profesyonel frontend deneyimim var. React ve Next.js ile de çalışıyorum. Golfam’ı Nitro ve PostgreSQL tabanlı backend dahil uçtan uca teslim ettim.",
+    "cv": "Frontend CV’yi İndir",
     "contact": "İletişime Geç"
   },
   "about": {
     "title": "Hakkımda",
-    "description": "Ben Navid Jaberi; güçlü bir frontend temeline sahip bir full-stack mühendisiyim. 4 yılı aşkın süredir Vue, Nuxt ve React ile SaaS platformlarından dahili araçlara ve SEO odaklı sitelere kadar gerçek web uygulamaları geliştiriyorum; bunların bir kısmını uzaktan çalışan ekiplerle yaptım.\n\nEn son, bir reklam ajansının WordPress sitesini tek geliştirici olarak full-stack bir Nuxt 4 uygulaması şeklinde yeniden yazdım. Bu iş beni arayüzün çok ötesine taşıdı: PostgreSQL üzerinde bir rezervasyon motoru, rol tabanlı kimlik doğrulama, Docker ile production ortamı ve CI'da 360'tan fazla test. Beni frontend'den full-stack'e taşıyan proje bu oldu ve backend tarafında derinleşmeye devam ediyorum.\n\nAyrıca npm'deki açık kaynak Vue 3 kütüphanem Vue Smart Loading Kit'i sürdürüyorum; birim, tarayıcı ve mutasyon testleriyle destekleniyor. Claude Code, Codex ve Copilot gibi yapay zekâ araçlarını her gün kullanıyorum; çıktılarını testler ve tipler kontrol ediyor.\n\nKullanıcıların hissettiği ama nadiren gördüğü şeyleri önemsiyorum: erişilebilirlik, Core Web Vitals, teknik SEO ve RTL ile çok dilli arayüzler.\n\nPsikoloji lisans derecem var; bu, geliştirdiğim ürünleri kullanan insanlara bakışımı hâlâ şekillendiriyor. Farsça (ana dil), İngilizce (ileri) ve Türkçe (temel) konuşuyorum.\n\nŞimdilik uzaktan, backend'de daha fazla sorumluluk alabileceğim bir full-stack rol arıyorum."
+    "description": "Ben Navid Jaberi. 4 yılı aşkın profesyonel deneyime sahip bir frontend mühendisiyim. Ağırlıklı olarak Vue, Nuxt ve TypeScript ile çalışıyorum. React ve Next.js ile de projeler yayınladım. SaaS arayüzleri, kurum içi araçlar ve halka açık web siteleri geliştirdim. Bu işlerin bir kısmını uzaktan çalışan ekiplerle yaptım.\n\nGolfam’ın ticari web platformunu uçtan uca teslim ettim. Buna reklam panosu kataloğu, müşteri ve personel arayüzleri, rezervasyon akışları, kimlik doğrulama, otomatik testler ve canlıya alma dahildi. Bu projede Node.js, Nitro ve PostgreSQL ile uygulamalı deneyim kazandım ve backend becerilerimi geliştirmeye devam ediyorum.\n\nnpm’de yayınlanan açık kaynak Vue 3 kütüphanesi Vue Smart Loading Kit’i sürdürüyorum. Kütüphanede birim, tarayıcı ve mutasyon testleri var. Geliştirme sürecimde yapay zekâ araçları kullanıyor, üretilen değişiklikleri gözden geçirip testler ve tip kontrolleriyle doğruluyorum.\n\nPsikoloji alanında lisans derecem var. Farsça ana dilim, ileri düzeyde İngilizce ve temel düzeyde Türkçe konuşuyorum."
   },
   "contact": {
     "title": "İletişim",
     "thanks": "Ziyaret ettiğiniz için teşekkürler!",
-    "description": "Şimdilik uzaktan full-stack rollere açığım. Bana en hızlı e-postayla ulaşabilir ya da LinkedIn'den mesaj atabilirsiniz.",
+    "description": "Uluslararası ekiplerde uzaktan Frontend Mühendisi olarak veya frontend ağırlıklı Full-Stack ya da Ürün Mühendisi rollerinde çalışmaya açığım. Bana e-posta veya LinkedIn üzerinden ulaşabilirsiniz.",
     "cvFullStack": "Full-Stack CV",
     "cvFrontend": "Frontend CV"
   },
@@ -37,6 +44,7 @@
   "projects": {
     "title": "Projeler",
     "featured": "Öne Çıkan",
+    "visitGolfam": "Golfam sitesini ziyaret et",
     "demo": "Canlı demo",
     "github": "GitHub",
     "npm": "npm",

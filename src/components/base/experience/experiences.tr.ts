@@ -5,13 +5,13 @@ export const experiencesTr = [
     date: "Eylül 2026 – Günümüz",
     type: "Serbest",
     points: [
-      "Bir açık hava reklam ajansının WordPress/WooCommerce sitesini (150'den fazla bilboard) full-stack bir Nuxt 4 + PostgreSQL uygulaması olarak yeniden yazdım: genel katalog, müşteri paneli ve personel yönetim paneli; her biri yüklenebilir bir PWA. Tek geliştiriciydim; Docker Compose, Nginx ve 360'tan fazla test çalıştıran GitHub Actions CI ile teslim ettim.",
-      "20 tabloluk bir PostgreSQL şeması ve çift rezervasyonu doğrudan veritabanı seviyesinde imkânsız kılan, eşzamanlılık testleriyle desteklenen bir rezervasyon motoru tasarladım.",
-      "Nitro üzerinde Node.js backend'ini geliştirdim (Zod doğrulamalı 89 API rotası): SMS tek kullanımlık kod ve şifreyle giriş, iptal edilebilir oturumlar ve rol tabanlı erişim kontrolü.",
-      "İndekslenmiş 300 URL'yi hiçbirini değiştirmeden taşıdım ve SSR ile önbellekleme sayesinde sunucu yanıt süresini 2,25 sn'den 10–25 ms'ye düşürdüm.",
+      "Tek geliştirici olarak Golfam’ın ticari Nuxt 4 platformunu teslim ettim: halka açık reklam panosu kataloğu, yüklenebilir müşteri ve personel panelleri ve Nitro ile PostgreSQL destekli rezervasyon akışı. Docker Compose ve Nginx ile yayına aldım, CI için GitHub Actions kullandım.",
       "Frontend'de: three.js ile 3D hero (draw call sayısı 163'ten 44'e), mobil öncelikli RTL arayüz, açık ve koyu tema, genel arama ve Celali takvimli tarih girişi.",
+      "Nitro üzerinde Node.js backend'ini geliştirdim (Zod doğrulamalı 89 API rotası): SMS tek kullanımlık kod ve şifreyle giriş, iptal edilebilir oturumlar ve rol tabanlı erişim kontrolü.",
+      "Aynı reklam panosu yüzeyi için onaylanmış rezervasyonların çakışmasını bir PostgreSQL exclusion constraint ile önledim. Rezervasyon akışını eşzamanlılık testleriyle doğruladım.",
+      "Nuxt geçişinde eski WordPress sayfalarına erişimi korudum ve gerektiğinde yönlendirmeler kullandım.",
     ],
-    link: "",
+    link: "https://golfamagency.ir/",
     skills: ["Nuxt 4", "TypeScript", "Node.js", "PostgreSQL", "Zod", "Docker", "Nginx", "GitHub Actions"],
   },
   {

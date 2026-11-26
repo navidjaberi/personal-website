@@ -1,4 +1,5 @@
 "use client";
+
 import Home from "@/src/components/sections/Home";
 import About from "@/src/components/sections/About";
 import Experiences from "@/src/components/sections/Experiences";
@@ -6,136 +7,89 @@ import Projects from "@/src/components/sections/Projects";
 import Skills from "@/src/components/sections/Skills";
 import Contact from "@/src/components/sections/Contact";
 import Header from "@/src/components/Header";
-import React, { useEffect, useState } from "react";
+import ScrollButton from "../ScrollButton";
+import { useEffect, useRef } from "react";
+import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
 import AnimatedCursor from "react-animated-cursor";
-import Loading from "@/src/components/SplashScreen";
-import { AnimatePresence } from "framer-motion";
-import { motion } from "framer-motion";
-// -------------------- DYNAMIC IMPORTS --------------------
+
 const Background3D = dynamic(() => import("@/src/components/fx/Background3D"), {
   ssr: false,
 });
-// -------------------- MAIN APP --------------------
-function App() {
-  const sections = ["home", "about", "experiences", "projects", "skills", "contact"];
-  const [heroReady, setHeroReady] = useState(false);
 
-  const appReady = heroReady;
+export default function PortfolioPage() {
+  const progressBar = useRef<HTMLDivElement>(null);
+  const t = useTranslations("nav");
 
   useEffect(() => {
-    const timer = setTimeout(() => setHeroReady(true), 2500);
-    return () => clearTimeout(timer);
-  }, []);
-
-  // -------------------- SCROLL PROGRESS BAR --------------------
-  useEffect(() => {
-    const onScroll = () => {
-      const scrollTop = window.scrollY;
+    const updateProgress = () => {
       const height = document.documentElement.scrollHeight - window.innerHeight;
-
-      const progress = (scrollTop / height) * 100;
-
-      const bar = document.getElementById("scroll-progress");
-
-      if (bar) {
-        bar.style.width = `${progress}%`;
+      const progress = height > 0 ? window.scrollY / height : 0;
+      if (progressBar.current) {
+        progressBar.current.style.width = `${Math.min(1, Math.max(0, progress)) * 100}%`;
       }
     };
 
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
+    updateProgress();
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    return () => window.removeEventListener("scroll", updateProgress);
   }, []);
+
   return (
     <>
-      <AnimatePresence>
-        {!appReady && (
-          <motion.div
-            className="fixed inset-0 z-[99999] bg-lightSecondary dark:bg-darkPrimary"
-            initial={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.6 }}
-          >
-            <Loading />
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      <div
-        className={`transition-opacity duration-700 ${
-          appReady ? "opacity-100" : "opacity-0"
-        }`}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[10000] focus:rounded-md focus:bg-white focus:px-4 focus:py-3 focus:text-black"
       >
-        {/* ---------------- CURSOR ---------------- */}
-        <div className="hidden md:block md:motion-reduce:hidden">
-          <AnimatedCursor
-            innerSize={0}
-            outerSize={35}
-            innerScale={1}
-            outerScale={2}
-            outerAlpha={0}
-            showSystemCursor={true}
-            innerStyle={{
-              backgroundColor: "var(--cursor-color)",
-            }}
-            outerStyle={{
-              border: "1px solid var(--cursor-color)",
-            }}
-            clickables={[
-              "a",
-              'input[type="text"]',
-              'input[type="email"]',
-              'input[type="number"]',
-              'input[type="submit"]',
-              'input[type="image"]',
-              "label[for]",
-              "select",
-              "textarea",
-              "button",
-              ".link",
-            ]}
-          />
-        </div>
+        {t("skipToContent")}
+      </a>
 
-        {/* ---------------- PROGRESS BAR ---------------- */}
-        <div className="fixed top-0 left-0 w-full h-[3px] z-[9999] bg-transparent">
-          <div
-            id="scroll-progress"
-            className="h-full bg-[#3b82f6] w-0 transition-[width] duration-100"
-          />
-        </div>
+      <div className="hidden md:block md:motion-reduce:hidden" aria-hidden="true">
+        <AnimatedCursor
+          innerSize={0}
+          outerSize={35}
+          innerScale={1}
+          outerScale={2}
+          outerAlpha={0}
+          showSystemCursor
+          outerStyle={{ border: "1px solid var(--cursor-color)" }}
+          clickables={["a", "button"]}
+        />
+      </div>
 
-        {/* ---------------- APP ---------------- */}
-        <Header ready={appReady} />
+      <div className="pointer-events-none fixed inset-x-0 top-0 z-[9999] h-[3px]" aria-hidden="true">
+        <div ref={progressBar} className="h-full w-0 bg-[#3b82f6]" />
+      </div>
 
-        <Background3D />
+      <Header />
+      <Background3D />
 
-        <section id="home">
-          <Home ready={appReady} onHeroLoaded={() => setHeroReady(true)} />
+      <main id="main-content" tabIndex={-1} className="portfolio-content">
+        <section id="home" tabIndex={-1}>
+          <Home />
         </section>
 
-        <section id="about">
+        <section id="about" tabIndex={-1}>
           <About />
         </section>
 
-        <section id="experiences">
+        <section id="experiences" tabIndex={-1}>
           <Experiences />
         </section>
 
-        <section id="projects">
+        <section id="projects" tabIndex={-1}>
           <Projects />
         </section>
 
-        <section id="skills">
+        <section id="skills" tabIndex={-1}>
           <Skills />
         </section>
 
-        <section id="contact">
+        <section id="contact" tabIndex={-1}>
           <Contact />
         </section>
-      </div>
+      </main>
+      <ScrollButton />
     </>
   );
 }
-
-export default App;

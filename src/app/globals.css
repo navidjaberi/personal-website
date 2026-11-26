@@ -7,7 +7,7 @@
 }
 .App {
   text-align: center;
-  position: absolute;
+  position: relative;
   z-index: 40;
 }
 html {
@@ -64,21 +64,38 @@ code {
     text-wrap: balance;
   }
 }
-.circle {
-  position: absolute;
-  aspect-ratio: 1;
-  inset: 0;
-  margin: auto;
+.portfolio-name {
+  font-family: Georgia, serif;
 }
-.letter {
-  position: absolute;
-  top: 0;
-  left: 50%;
 
+html[lang="fa"] .portfolio-name {
+  font-family: var(--font-vazirmatn), sans-serif;
 }
-@media only screen and (max-width: 700px) {
-  
+
+#main-content,
+.portfolio-content > section {
+  scroll-margin-top: 1rem;
 }
+
+@media (min-width: 768px) {
+  #main-content,
+  .portfolio-content > section {
+    scroll-margin-top: 6.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-animation {
+    animation: none;
+  }
+}
+
 html {
   color-scheme: dark;
 }

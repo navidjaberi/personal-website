@@ -1,18 +1,28 @@
 import "../globals.css";
-import { NextIntlClientProvider } from "next-intl";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
-import ScrollButton from "../ScrollButton";
 import Providers from "../providers";
 import { Vazirmatn } from "next/font/google";
+import { notFound } from "next/navigation";
+import { routing } from "@/src/i18n/routing";
+import { localeAlternates, siteUrl } from "@/src/i18n/seo";
 const vazirmatn = Vazirmatn({
   subsets: ["arabic", "latin"],
   variable: "--font-vazirmatn",
 });
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
 }) {
+  if (!hasLocale(routing.locales, locale)) notFound();
+
   const t = await getTranslations({ locale, namespace: "meta" });
   const ogLocales: Record<string, string> = {
     en: "en_US",
@@ -21,7 +31,7 @@ export async function generateMetadata({
   };
 
   return {
-    metadataBase: new URL("https://navidjaberi.vercel.app"),
+    metadataBase: new URL(siteUrl),
     title: t("title"),
     description: t("description"),
     icons: {
@@ -30,12 +40,7 @@ export async function generateMetadata({
     },
     alternates: {
       canonical: `/${locale}`,
-      languages: {
-        fa: "/fa",
-        en: "/en",
-        tr: "/tr",
-        "x-default": "/en",
-      },
+      languages: localeAlternates,
     },
     openGraph: {
       title: t("title"),
@@ -64,7 +69,9 @@ export default async function LocaleLayout({
   children: React.ReactNode;
   params: { locale: string };
 }) {
-  const messages = await getMessages();
+  if (!hasLocale(routing.locales, locale)) notFound();
+
+  const messages = await getMessages({ locale });
 
   return (
     <html
@@ -74,11 +81,10 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <body
-        className="App overflow-x-hidden bg-[#DDD0C8] dark:bg-[#0c0a09] transition-colors"
+        className="App bg-[#DDD0C8] dark:bg-[#0c0a09] transition-colors"
       >
         <NextIntlClientProvider messages={messages}>
           <Providers>
-            <ScrollButton />
             {children}
           </Providers>
         </NextIntlClientProvider>

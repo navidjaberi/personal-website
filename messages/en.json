@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Navid Jaberi | Full-Stack Engineer (Vue · React · Node.js · PostgreSQL)",
-    "description": "Navid Jaberi, a full-stack engineer with 4+ years building production web apps with Vue, Nuxt and React, and the Node.js and PostgreSQL behind them. Projects, experience and resume."
+    "title": "Navid Jaberi | Frontend Engineer · Vue & Nuxt",
+    "description": "Frontend engineer with 4+ years of professional experience, primarily in Vue and Nuxt, with React, Next.js and hands-on backend work on Golfam."
   },
   "nav": {
     "home": "Home",
@@ -9,24 +9,31 @@
     "experiences": "Experiences",
     "projects": "Projects",
     "skills": "Skills",
-    "contact": "Contact"
+    "contact": "Contact",
+    "skipToContent": "Skip to content",
+    "primaryNavigation": "Primary navigation",
+    "menu": "Menu",
+    "toggleTheme": "Toggle theme",
+    "changeLanguage": "Change language",
+    "scrollToTop": "Scroll to top"
   },
   "hero": {
-    "role": "Full-Stack Engineer",
-    "stack": "Vue · React · Node.js · PostgreSQL",
+    "name": "Navid Jaberi",
+    "role": "Frontend Engineer",
+    "stack": "Vue · Nuxt · TypeScript · React · Next.js",
     "location": "Tehran, Iran (UTC+3:30) · Open to remote",
-    "description": "I build web apps end to end, from Vue and React interfaces to the Node.js and PostgreSQL behind them, and I test what I ship.",
-    "cv": "Download CV",
+    "description": "I have 4+ years of professional frontend experience, primarily with Vue and Nuxt. I also work with React and Next.js and delivered Golfam end to end, including its Nitro and PostgreSQL backend.",
+    "cv": "Download Frontend CV",
     "contact": "Contact Me"
   },
   "about": {
     "title": "About Me",
-    "description": "I'm Navid Jaberi, a full-stack engineer with a strong frontend core. For more than 4 years I've built production web apps with Vue, Nuxt and React, from SaaS platforms and internal tools to SEO-driven public sites, including in remote teams.\n\nMost recently I rebuilt an advertising agency's WordPress site as a full-stack Nuxt 4 app, as the only developer on it. That took me well past the UI: a PostgreSQL booking engine, role-based auth, a Docker production stack and 360+ tests in CI. It's the project that moved me from frontend to full-stack, and I'm still going deeper on the backend side.\n\nI also maintain Vue Smart Loading Kit, an open-source Vue 3 library on npm with unit, browser and mutation testing. I use AI coding tools like Claude Code, Codex and Copilot every day, and I lean on tests and types to keep their output honest.\n\nI care about the parts users feel but rarely see: accessibility, Core Web Vitals, technical SEO, and RTL and multilingual interfaces.\n\nI hold a bachelor's degree in psychology, which still shapes how I think about the people using what I build. I speak Persian (native), English (advanced) and Turkish (basic).\n\nI'm looking for a full-stack role, remote for now, where I can take on more of the backend."
+    "description": "I'm Navid Jaberi, a frontend engineer with 4+ years of professional experience. I work primarily with Vue, Nuxt and TypeScript and have also shipped with React and Next.js. I've built SaaS interfaces, internal tools and public websites, including on remote teams.\n\nI delivered Golfam's commercial web platform end to end, including the billboard catalogue, customer and staff interfaces, booking workflows, authentication, automated tests and deployment. This gave me hands-on experience with Node.js, Nitro and PostgreSQL, and I'm continuing to deepen my backend skills.\n\nI maintain Vue Smart Loading Kit, an open-source Vue 3 library on npm with unit, browser and mutation tests. I use AI coding tools in my workflow, review generated changes and verify them with tests and type checks.\n\nI hold a bachelor's degree in psychology. I speak Persian (native), English (advanced) and Turkish (basic)."
   },
   "contact": {
     "title": "Contact",
     "thanks": "Thanks for visiting!",
-    "description": "I'm open to full-stack roles, remote for now. The quickest way to reach me is email, or you can message me on LinkedIn.",
+    "description": "I'm open to international remote Frontend Engineer roles and frontend-focused Full-Stack or Product Engineer roles. You can reach me by email or on LinkedIn.",
     "cvFullStack": "Full-Stack CV",
     "cvFrontend": "Frontend CV"
   },
@@ -37,6 +44,7 @@
   "projects": {
     "title": "Projects",
     "featured": "Featured",
+    "visitGolfam": "Visit Golfam",
     "demo": "Live demo",
     "github": "GitHub",
     "npm": "npm",

@@ -3,8 +3,8 @@ export const projectsEn = [
     id: "golfam",
     featured: true,
     title: "Golfam",
-    subtitle: "Full-stack rebuild of an advertising agency's site · sole developer",
-    status: "Launching November 2026",
+    subtitle: "Commercial billboard booking platform · sole developer",
+    status: "Live in production",
     stats: [
       { to: 360, suffix: "+", label: "tests in CI" },
       { from: 2250, to: 25, suffix: " ms", done: "10–25 ms", label: "server response, down from 2.25 s" },
@@ -14,20 +14,20 @@ export const projectsEn = [
     billboard: [
       { title: "Golfam", subtitle: "150+ billboards, rebuilt as a full-stack Nuxt 4 app" },
       { title: "2.25 s → 10–25 ms", subtitle: "Server response time with SSR and caching" },
-      { title: "360+ tests", subtitle: "20 PostgreSQL tables, 89 API routes, no double bookings" },
+      { title: "360+ tests", subtitle: "PostgreSQL prevents overlapping confirmed bookings" },
     ],
     points: [],
     caseStudy: {
       problem:
-        "Golfam, an outdoor-advertising agency with 150+ billboards, ran on WordPress and WooCommerce, with server responses around 2.25 s. The new site needed online bookings, customer accounts and a staff admin, without losing any of its 300 indexed URLs.",
+        "Golfam needed to add online booking requests, customer accounts and a staff panel to its public billboard catalogue while preserving access to its existing WordPress pages.",
       built: [
-        "A Nuxt 4 + PostgreSQL app in three parts: a public catalogue, a customer panel and a staff admin, each an installable PWA.",
+        "A Nuxt 4 and PostgreSQL platform with a public catalogue and two installable PWAs: the customer panel and staff admin.",
         "A Node.js backend on Nitro: 89 API routes with Zod validation, SMS one-time-code and password login, revocable sessions and role-based access control.",
         "A mobile-first RTL interface with light and dark themes, global search, a Jalali date input and a three.js 3D hero.",
       ],
       decisions: [
-        "Made double booking impossible in the database itself, not just in app code, and covered it with concurrency tests.",
-        "Kept every one of the 300 indexed URLs exactly as it was, so the move wouldn't cost the agency its search traffic.",
+        "Used a PostgreSQL exclusion constraint to prevent overlapping confirmed bookings for the same billboard face. Covered the booking flow with concurrency tests.",
+        "Preserved access to legacy WordPress pages during the Nuxt migration, using redirects where needed.",
         "Shipped on Docker Compose and Nginx, with GitHub Actions running the full test suite on every push.",
       ],
       results: [
@@ -37,7 +37,7 @@ export const projectsEn = [
       ],
     },
     stack: ["Nuxt 4", "TypeScript", "Node.js (Nitro)", "PostgreSQL", "Zod", "Docker", "Vitest", "Playwright"],
-    links: [],
+    links: [{ label: "visitGolfam", href: "https://golfamagency.ir/" }],
   },
   {
     id: "vue-smart-loading-kit",

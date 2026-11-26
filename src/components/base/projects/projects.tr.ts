@@ -3,8 +3,8 @@ export const projectsTr = [
     id: "golfam",
     featured: true,
     title: "Golfam",
-    subtitle: "Bir reklam ajansının sitesinin full-stack yeniden yazımı · tek geliştirici",
-    status: "Kasım 2026'da yayında",
+    subtitle: "Ticari reklam panosu rezervasyon platformu · tek geliştirici",
+    status: "Yayında",
     stats: [
       { to: 360, suffix: "+", label: "CI'da test" },
       { from: 2250, to: 25, suffix: " ms", done: "10–25 ms", label: "sunucu yanıt süresi, önce 2,25 sn" },
@@ -14,20 +14,20 @@ export const projectsTr = [
     billboard: [
       { title: "Golfam", subtitle: "150'den fazla bilboard, full-stack bir Nuxt 4 uygulaması olarak yeniden yazıldı" },
       { title: "2,25 sn → 10–25 ms", subtitle: "SSR ve önbellekleme ile sunucu yanıt süresi" },
-      { title: "360+ test", subtitle: "20 PostgreSQL tablosu, 89 API rotası, çift rezervasyon yok" },
+      { title: "360+ test", subtitle: "PostgreSQL, onaylı rezervasyonların çakışmasını önler" },
     ],
     points: [],
     caseStudy: {
       problem:
-        "150'den fazla bilboardu olan açık hava reklam ajansı Golfam, WordPress ve WooCommerce üzerinde çalışıyordu ve sunucu yanıt süresi 2,25 sn civarındaydı. Yeni sitenin çevrim içi rezervasyonlara, müşteri hesaplarına ve bir personel paneline ihtiyacı vardı; indekslenmiş 300 URL'den hiçbirini kaybetmeden.",
+        "Golfam, mevcut WordPress sayfalarına erişimi koruyarak halka açık reklam panosu kataloğuna çevrim içi rezervasyon talepleri, müşteri hesapları ve bir personel paneli eklemek istiyordu.",
       built: [
-        "Üç bölümden oluşan bir Nuxt 4 + PostgreSQL uygulaması: genel katalog, müşteri paneli ve personel yönetim paneli; her biri yüklenebilir bir PWA.",
+        "Halka açık bir katalog ve iki yüklenebilir PWA (müşteri paneli ve personel yönetim paneli) içeren Nuxt 4 ve PostgreSQL platformu.",
         "Nitro üzerinde bir Node.js backend: Zod doğrulamalı 89 API rotası, SMS tek kullanımlık kod ve şifreyle giriş, iptal edilebilir oturumlar ve rol tabanlı erişim kontrolü.",
         "Açık ve koyu temalı, genel aramalı, Celali takvimli tarih girişli ve three.js 3D hero'lu, mobil öncelikli bir RTL arayüz.",
       ],
       decisions: [
-        "Çift rezervasyonu yalnızca uygulama kodunda değil, doğrudan veritabanında imkânsız kıldım ve eşzamanlılık testleriyle güvenceye aldım.",
-        "Taşımanın ajansın arama trafiğine mal olmaması için indekslenmiş 300 URL'nin her birini olduğu gibi korudum.",
+        "Aynı reklam panosu yüzeyi için onaylanmış rezervasyonların çakışmasını bir PostgreSQL exclusion constraint ile önledim. Rezervasyon akışını eşzamanlılık testleriyle doğruladım.",
+        "Nuxt geçişinde eski WordPress sayfalarına erişimi korudum ve gerektiğinde yönlendirmeler kullandım.",
         "Docker Compose ve Nginx ile yayına aldım; GitHub Actions her push'ta tüm test paketini çalıştırıyor.",
       ],
       results: [
@@ -37,7 +37,7 @@ export const projectsTr = [
       ],
     },
     stack: ["Nuxt 4", "TypeScript", "Node.js (Nitro)", "PostgreSQL", "Zod", "Docker", "Vitest", "Playwright"],
-    links: [],
+    links: [{ label: "visitGolfam", href: "https://golfamagency.ir/" }],
   },
   {
     id: "vue-smart-loading-kit",

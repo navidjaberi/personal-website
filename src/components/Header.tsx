@@ -1,380 +1,197 @@
 "use client";
+
+import { useEffect, useRef, useState, useTransition, type MouseEvent } from "react";
+import { Bars3Icon, MoonIcon, SunIcon } from "@heroicons/react/24/outline";
+import { useLocale, useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
-import React, { useRef, useState } from "react";
-import { useAnimate, stagger, motion } from "framer-motion";
-import { ease } from "@/src/components/motion";
-import { useCallback, useEffect } from "react";
-import { Link } from "react-scroll";
-import { MoonIcon, SunIcon, Bars3Icon } from "@heroicons/react/24/outline";
-import { usePathname, useRouter } from "../i18n/navigation";
-import { useTransition } from "react";
-import { useTranslations } from "next-intl";
-import { useLocale } from "next-intl";
 import FlagImage from "@/src/components/base/header/FlagImage";
-const Header: React.FC<{ ready?: boolean }> = ({ ready = true }) => {
-  const languages = [
-    {
-      code: "en",
-      name: "English",
-      flag: "/flags/us.svg",
-    },
-    {
-      code: "fa",
-      name: "فارسی",
-      flag: "/flags/ir.svg",
-    },
-    {
-      code: "tr",
-      name: "Türkçe",
-      flag: "/flags/tr.svg",
-    },
-  ];
-  const navItems = ["home", "about", "experiences", "projects", "skills", "contact"];
-  const [open, setOpen] = useState(false);
-  const mobileDropdownRef = useRef<HTMLDivElement | null>(null);
-  const desktopDropdownRef = useRef<HTMLDivElement | null>(null);
-  const locale = useLocale();
-  const [activeSection, setActiveSection] = useState<string>("home");
+import { usePathname, useRouter } from "../i18n/navigation";
+
+const languages = [
+  { code: "en", name: "English", flag: "/flags/us.svg" },
+  { code: "fa", name: "\u0641\u0627\u0631\u0633\u06cc", flag: "/flags/ir.svg" },
+  { code: "tr", name: "T\u00fcrk\u00e7e", flag: "/flags/tr.svg" },
+];
+
+const sectionIds = ["home", "about", "experiences", "projects", "skills", "contact"];
+
+export default function Header() {
+  const [languageOpen, setLanguageOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
+  const [atTop, setAtTop] = useState(true);
+  const languageMenu = useRef<HTMLDivElement>(null);
+  const languageButton = useRef<HTMLButtonElement>(null);
+  const menuButton = useRef<HTMLButtonElement>(null);
   const { resolvedTheme, setTheme } = useTheme();
-  const [scope, animate] = useAnimate();
-  const [menuActive, setMenuActive] = useState<boolean>(false);
-  const [headerStickTop, setHeaderStickTop] = useState<boolean>(false);
-  const pathname = usePathname();
-  const router = useRouter();
   const [mounted, setMounted] = useState(false);
   const [isPending, startTransition] = useTransition();
+  const locale = useLocale();
+  const pathname = usePathname();
+  const router = useRouter();
   const t = useTranslations("nav");
-  const currentLanguage =
-    languages.find((l) => l.code === locale) ?? languages[0];
-  const switchLanguage = (locale: string) => {
-    startTransition(() => {
-      router.replace(pathname, {
-        locale,
-      });
-    });
-  };
-  useEffect(() => {
-    ["/flags/us.svg", "/flags/ir.svg", "/flags/tr.svg"].forEach((flag) => {
-      const img = new window.Image();
-      img.src = flag;
-    });
-  }, []);
-  useEffect(() => {
-    const onScroll = () => {
-      setHeaderStickTop(window.scrollY > 800);
-    };
+  const currentLanguage = languages.find((language) => language.code === locale) ?? languages[0];
 
-    onScroll();
-
-    window.addEventListener("scroll", onScroll);
-
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-  const darkModeToggle = () => {
-    resolvedTheme == "dark" ? setTheme("light") : setTheme("dark");
-  };
-  const toggleMenu = () => {
-    setMenuActive((prv) => !prv);
-  };
-  const handleSetActive = (id: string) => {
-    setActiveSection(id);
-
-    window.history.replaceState({}, "", `#${id}`);
-
-    setMenuActive(false);
-  };
-  useEffect(() => {
-    animate(
-      "li",
-      menuActive
-        ? { opacity: 1, scale: 1, filter: "blur(0px)" }
-        : { opacity: 0, scale: 0.3, filter: "blur(20px)" },
-      {
-        duration: 0.2,
-        delay: menuActive ? stagger(0.1, { startDelay: 0.15 }) : 0,
-      },
-    );
-  }, [menuActive, animate]);
+  useEffect(() => setMounted(true), []);
 
   useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      const insideMobile = mobileDropdownRef.current?.contains(
-        event.target as Node,
-      );
-
-      const insideDesktop = desktopDropdownRef.current?.contains(
-        event.target as Node,
-      );
-
-      if (!insideMobile && !insideDesktop) {
-        setOpen(false);
+    const sections = sectionIds.map((id) => document.getElementById(id));
+    const updateActiveSection = () => {
+      setAtTop(window.scrollY <= 800);
+      let current = "home";
+      for (const section of sections) {
+        if (section && section.getBoundingClientRect().top <= 112) {
+          current = section.id;
+        }
       }
-    }
-
-    document.addEventListener("mousedown", handleClickOutside);
-
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
-  useEffect(() => {
-    function handleKeyDown(e: KeyboardEvent) {
-      if (e.key === "Escape") {
-        setOpen(false);
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1) {
+        current = "contact";
       }
-    }
-
-    document.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      document.removeEventListener("keydown", handleKeyDown);
+      setActiveSection(current);
     };
-  }, []);
+
+    updateActiveSection();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
+    return () => {
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
+    };
+  }, [pathname, locale]);
 
   useEffect(() => {
-    const hash = window.location.hash.replace("#", "");
+    if (!languageOpen) return;
+    const closeOnOutsideClick = (event: PointerEvent) => {
+      if (!languageMenu.current?.contains(event.target as Node)) {
+        setLanguageOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", closeOnOutsideClick);
+    return () => document.removeEventListener("pointerdown", closeOnOutsideClick);
+  }, [languageOpen]);
 
-    if (!hash) return;
-
-    const element = document.getElementById(hash);
-
-    if (!element) return;
-
-    requestAnimationFrame(() => {
-      element.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
-    });
-  }, []);
   useEffect(() => {
-    setMounted(true);
-  }, []);
+    if (!languageOpen && !menuOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      event.preventDefault();
+      if (languageOpen) {
+        setLanguageOpen(false);
+        languageButton.current?.focus();
+      } else {
+        setMenuOpen(false);
+        menuButton.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [languageOpen, menuOpen]);
+
+  const selectLanguage = (code: string) => {
+    setLanguageOpen(false);
+    languageButton.current?.focus();
+    if (code === locale) return;
+
+    const href = pathname + window.location.search + window.location.hash;
+    startTransition(() => router.replace(href, { locale: code }));
+  };
+
+  const navigateToSection = (event: MouseEvent<HTMLAnchorElement>, id: string) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    setMenuOpen(false);
+    document.getElementById(id)?.focus({ preventScroll: true });
+  };
+
   return (
-    <>
-      <div className="menu" ref={scope}>
-        <div className="md:hidden flex items-center justify-between h-16 w-full px-5">
-          <div>
-            <motion.button
-              whileTap={{ scale: 1.1 }}
-              className={`${
-                menuActive ? "bg-lightSecondary" : "bg-[#DDD0C8] "
-              } dark:bg-transparent  p-1  rounded-lg mx-1`}
-              onClick={toggleMenu}
-              aria-label="Menu"
-            >
-              <Bars3Icon className="h-6 w-6 " />
-            </motion.button>
-          </div>
-          <div className="flex items-center">
-            <button onClick={darkModeToggle} aria-label="Toggle theme">
-              {mounted &&
-                (resolvedTheme === "dark" ? (
-                  <SunIcon className="h-6 w-6" />
-                ) : (
-                  <MoonIcon className="h-6 w-6 " />
-                ))}
-            </button>
-            <div className="flex items-center ml-3">
-              <div className="relative z-50" ref={mobileDropdownRef}>
-                <button
-                  onClick={() => setOpen(!open)}
-                  aria-label="Change language"
-                  className="flex items-center rounded-full  hover:bg-white/10 transition"
-                >
-                  <FlagImage
-                    key={currentLanguage.flag}
-                    src={currentLanguage.flag}
-                    alt={currentLanguage.name}
-                    size={20}
-                    pending={isPending}
-                    className="w-5 h-5"
-                  />
-                </button>
-
-                {open && (
-                  <div
-                    className={`absolute end-0 mt-2 w-44 rounded-xl border   z-[9999]
-
-                bg-lightSecondary  dark:bg-darkPrimary
-                shadow-2xl
-                transition-all duration-200 origin-top-right
-                ${
-                  open
-                    ? "scale-100 opacity-100"
-                    : "pointer-events-none scale-95 opacity-0"
-                }`}
-                  >
-                    {languages.map((language) => (
-                      <button
-                        key={language.code}
-                        onClick={() => {
-                          switchLanguage(language.code);
-                          setOpen(false);
-                        }}
-                        className={`
-                      flex w-full items-center gap-3 px-4 py-3 transition
-                      
-                      ${
-                        currentLanguage.code === language.code
-                          ? "bg-white/10"
-                          : "hover:bg-white/5"
-                      }
-                      `}
-                      >
-                        <FlagImage
-                          src={language.flag}
-                          alt={language.name}
-                          size={24}
-                          className="w-6 h-6"
-                        />
-
-                        <span className="text-darkPrimary dark:text-white">
-                          {language.name}
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-        <motion.ul
-          className={`${
-            menuActive ? "block" : "hidden"
-          } divide-y-[0.4px] md:hidden  transition duration-300 bg-lightSecondary dark:bg-darkPrimary mb-12 mx-3 border-[0.4px]`}
-        >
-          <motion.li>
-            {navItems.map((item) => (
-              <Link
-                className="block p-4 text-xs font-semibold text-[#9ca3af] focus:bg-white hover:bg-white dark:focus:bg-darkSecondary dark:hover:bg-darkSecondary rounded"
-                to={item}
-                key={item}
-                smooth={true}
-                duration={500}
-                offset={-80}
-                onSetActive={handleSetActive}
-              >
-                {t(item)}
-              </Link>
-            ))}
-          </motion.li>
-        </motion.ul>
-      </div>
-      <motion.nav
-        className={`${
-          headerStickTop ? "translate-y-0" : "translate-y-10 "
-        }, hidden md:block transition-transform duration-300 rounded-3xl  dark:bg-darkPrimary bg-lightPrimary p-3  lg:w-7/12 md:w-8/12  fixed right-2/4 translate-x-1/2 z-50 uppercase`}
-        style={{ width: 700 }}
-        initial={{ opacity: 0 }}
-        animate={{
-          opacity: ready ? 1 : 0,
-          borderRadius: headerStickTop ? "0 0 20px 20px" : "40px",
-        }}
-        transition={{
-          opacity: { duration: 0.8, delay: 0.2, ease },
-          borderRadius: { duration: 0.3, ease },
-        }}
+    <header
+      className={`relative z-50 grid h-16 grid-cols-[1fr_auto_auto] items-center gap-2 px-4 text-lightPrimary dark:text-white md:fixed md:inset-x-0 md:mx-auto md:w-[calc(100%_-_2rem)] md:max-w-[700px] md:grid-cols-[auto_1fr_auto] md:bg-lightPrimary md:px-3 md:text-white md:transition-[top,border-radius] md:duration-300 md:motion-reduce:transition-none md:dark:bg-darkPrimary ${atTop ? "md:top-8 md:rounded-full" : "md:top-0 md:rounded-b-3xl"}`}
+    >
+      <button
+        ref={menuButton}
+        type="button"
+        className="flex size-11 items-center justify-center justify-self-start rounded-lg hover:bg-black/5 dark:hover:bg-white/10 md:hidden"
+        aria-label={t("menu")}
+        aria-controls="section-navigation"
+        aria-expanded={menuOpen}
+        onClick={() => setMenuOpen((open) => !open)}
       >
-        <div className="items-center text-center justify-center  md:flex">
-          <div className="flex items-center ml-3">
-            <button onClick={darkModeToggle} aria-label="Toggle theme">
-              {mounted &&
-                (resolvedTheme === "dark" ? (
-                  <SunIcon className="h-6 w-6 " />
-                ) : (
-                  <MoonIcon className="h-6 w-6 text-white" />
-                ))}
-            </button>
-          </div>
-          <div className="w-full  flex justify-center  items-center ">
-            <div className="text-xs  flex justify-center  items-center gap-8">
-              {navItems.map((item) => (
-                <React.Fragment key={item}>
-                  <Link
-                    className={`${
-                      activeSection === item
-                        ? "text-white scale-110 "
-                        : "text-lightSecondary dark:text-darkSecondary scale-1 "
-                    } block  lg:inline-block lg:mt-0  relative group`}
-                    to={item}
-                    smooth={true}
-                    duration={500}
-                    offset={-80}
-                    onSetActive={handleSetActive}
-                    spy
-                  >
-                    {t(item)}
-                  </Link>
-                  <span className="absolute left-0 bottom-0 w-0 h-0.5 bg-lightSecondary dark:bg-darkSecondary transition-width duration-300 group-hover:w-full "></span>
-                </React.Fragment>
-              ))}
-            </div>
-          </div>
-          <div className="flex items-center ml-3">
-            <div className="relative" ref={desktopDropdownRef}>
-              <button
-                onClick={() => setOpen(!open)}
-                aria-label="Change language"
-                className="flex items-center rounded-full  hover:bg-white/10 transition"
+        <Bars3Icon className="size-6" aria-hidden="true" />
+      </button>
+
+      <nav
+        id="section-navigation"
+        aria-label={t("primaryNavigation")}
+        className={`absolute inset-x-4 top-full rounded-xl border border-lightPrimary/30 bg-lightSecondary p-2 shadow-lg dark:border-darkSecondary/30 dark:bg-darkPrimary md:static md:col-start-2 md:row-start-1 md:block md:border-0 md:bg-transparent md:p-0 md:shadow-none md:dark:bg-transparent ${menuOpen ? "block" : "hidden"}`}
+      >
+        <ul className="md:flex md:flex-wrap md:items-center md:justify-center md:gap-x-3 lg:gap-x-5">
+          {sectionIds.map((id) => (
+            <li key={id}>
+              <a
+                href={`#${id}`}
+                aria-current={activeSection === id ? "location" : undefined}
+                onClick={(event) => navigateToSection(event, id)}
+                className="block rounded-md px-2 py-3 text-start text-sm text-lightPrimary hover:bg-black/5 aria-[current=location]:font-bold dark:text-white dark:hover:bg-white/10 md:py-2 md:text-center md:text-xs md:text-white md:hover:bg-white/10 md:aria-[current=location]:underline md:aria-[current=location]:underline-offset-4"
               >
-                <FlagImage
-                  key={currentLanguage.flag}
-                  src={currentLanguage.flag}
-                  alt={currentLanguage.name}
-                  size={28}
-                  pending={isPending}
-                  className="w-7 h-6"
-                />
+                {t(id)}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        className="col-start-2 row-start-1 flex size-11 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 md:col-start-1 md:hover:bg-white/10"
+        onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+        aria-label={t("toggleTheme")}
+      >
+        {mounted && (resolvedTheme === "dark" ? (
+          <SunIcon className="size-6" aria-hidden="true" />
+        ) : (
+          <MoonIcon className="size-6" aria-hidden="true" />
+        ))}
+      </button>
+
+      <div ref={languageMenu} className="relative col-start-3 row-start-1">
+        <button
+          ref={languageButton}
+          type="button"
+          onClick={() => setLanguageOpen((open) => !open)}
+          aria-label={`${t("changeLanguage")} (${currentLanguage.name})`}
+          aria-controls="language-options"
+          aria-expanded={languageOpen}
+          className="flex size-11 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 md:hover:bg-white/10"
+        >
+          <FlagImage
+            key={currentLanguage.flag}
+            src={currentLanguage.flag}
+            alt=""
+            size={24}
+            pending={isPending}
+            className="size-6"
+          />
+        </button>
+
+        <ul
+          id="language-options"
+          hidden={!languageOpen}
+          className="absolute end-0 mt-2 w-44 rounded-xl border border-lightPrimary/30 bg-lightSecondary p-1 shadow-xl dark:border-darkSecondary/30 dark:bg-darkPrimary"
+        >
+          {languages.map((language) => (
+            <li key={language.code}>
+              <button
+                type="button"
+                onClick={() => selectLanguage(language.code)}
+                aria-current={language.code === locale ? "true" : undefined}
+                className="flex min-h-11 w-full items-center gap-3 rounded-lg px-3 text-start text-lightPrimary hover:bg-black/5 aria-[current=true]:font-bold dark:text-white dark:hover:bg-white/10"
+              >
+                <FlagImage src={language.flag} alt="" size={24} className="size-6" />
+                <span lang={language.code}>{language.name}</span>
               </button>
-
-              {open && (
-                <div
-                  className={`absolute end-0 mt-2 w-44 rounded-xl border
-                bg-lightPrimary dark:bg-darkPrimary
-                shadow-2xl
-                transition-all duration-200 origin-top-right
-                ${
-                  open
-                    ? "scale-100 opacity-100"
-                    : "pointer-events-none scale-95 opacity-0"
-                }`}
-                >
-                  {languages.map((language) => (
-                    <button
-                      key={language.code}
-                      onClick={() => {
-                        switchLanguage(language.code);
-                        setOpen(false);
-                      }}
-                      className={`
-                      flex w-full items-center gap-3 px-4 py-3 transition
-                      
-                      ${
-                        currentLanguage.code === language.code
-                          ? "bg-white/10"
-                          : "hover:bg-white/5"
-                      }
-                      `}
-                    >
-                      <FlagImage
-                        src={language.flag}
-                        alt={language.name}
-                        size={24}
-                        className="w-6 h-6"
-                      />
-
-                      <span className="text-white">{language.name}</span>
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-      </motion.nav>
-    </>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </header>
   );
-};
-export default Header;
+}

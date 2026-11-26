@@ -1,182 +1,73 @@
 "use client";
-import classes from "@/styles/home.module.css";
-import landingImgLight from "@/public/img/landing.jpg";
+
+import landingImage from "@/public/img/landing.jpg";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ease, hoverTap } from "@/src/components/motion";
-import { useTheme } from "next-themes";
-import { scroller } from "react-scroll";
-import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { useLocale } from "next-intl";
 import { ArrowDownTrayIcon } from "@heroicons/react/24/outline";
+import { hoverTap } from "@/src/components/motion";
 import TiltCard from "@/src/components/fx/TiltCard";
 import Magnetic from "@/src/components/fx/Magnetic";
-type HomeProps = {
-  ready?: boolean;
-  onHeroLoaded?: () => void;
-};
-const Home = ({ ready = true, onHeroLoaded }: HomeProps) => {
-  const [mounted, setMounted] = useState(false);
-  const { resolvedTheme } = useTheme();
-  const t = useTranslations("hero");
-  const locale = useLocale();
-  const contactHandler = () => {
-    scroller.scrollTo("contact", {
-      duration: 500,
-      smooth: true,
-      offset: -80,
-    });
-  };
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-  return (
-    <div className=" mx-auto md:h-screen  flex items-center  dark:text-white text-[#271C35] md:pt-17">
-      <div className="flex items-center md:flex-row flex-col-reverse md:mt-1 ">
-        <div
-          className={`md:w-3/12 md:grow-0 w-full ${
-            locale === "fa" ? "md:pr-12" : ""
-          }`}
-        >
-          {locale === "fa" ? (
-            <motion.h1
-              className="font-black lg:text-9xl text-8xl  flex flex-col lg:-mt-5 mt-12"
-              style={{ fontFamily: "serif" }}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: ready ? 1 : 0 }}
-              transition={{ duration: 0.8, ease }}
-            >
-              {" "}
-              <motion.span className="md:text-right md:-ml-60 md:-mt-28  md:text-8xl text-6xl">
-                نوید
-              </motion.span>
-              <motion.span className="md:text-right md:-mt-3  md:text-8xl text-6xl md:mr-12">
-                جابری
-              </motion.span>
-            </motion.h1>
-          ) : (
-            <motion.h1
-              className="font-black lg:text-9xl text-8xl  flex flex-col lg:-mt-5 mt-12"
-              style={{ fontFamily: "serif" }}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: ready ? 1 : 0 }}
-              transition={{ duration: 0.8, ease }}
-            >
-              <motion.span className="md:text-left md:ml-7 -ml-60 md:-mt-12 ">
-                NA
-              </motion.span>
-              <motion.span
-                className={classes.text_second_piece}
-                initial={{ x: -60 }}
-                animate={{ x: ready ? 0 : -60 }}
-                transition={{ duration: 1.2, delay: 0.1, ease }}
-              >
-                VID
-              </motion.span>
-              <motion.span className={classes.text_third_piece}>JA</motion.span>
-              <motion.span
-                className={classes.text_forth_piece}
-                initial={{ x: -60 }}
-                animate={{ x: ready ? 0 : -60 }}
-                transition={{ duration: 1.2, delay: 0.2, ease }}
-              >
-                BERI
-              </motion.span>
-            </motion.h1>
-          )}
-          <motion.div
-            className=" md:ml-7 lg:mt-11 md:mt-4 mt-10"
-            dir={locale === "fa" ? "rtl" : "ltr"}
-          >
-            <motion.p
-              className="lg:text-xl text-base font-semibold px-2 text-lightPrimary dark:text-darkSecondary"
-              initial={{ opacity: 0, y: 20 }}
-              animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-              transition={{ duration: 0.8, delay: 0.25, ease }}
-            >
-              {t("role")}
-              <bdi dir="ltr" className="block lg:text-lg text-sm mt-1">
-                {t("stack")}
-              </bdi>
-            </motion.p>
-            <motion.p
-              className="text-xs md:text-sm px-2 mt-1 mb-4 opacity-70 text-black dark:text-white"
-              initial={{ opacity: 0, y: 20 }}
-              animate={ready ? { opacity: 0.7, y: 0 } : { opacity: 0, y: 20 }}
-              transition={{ duration: 0.8, delay: 0.3, ease }}
-            >
-              {t("location")}
-            </motion.p>
-            <motion.p
-              className="lg:text-lg md:text-md text-sm px-2  text-black dark:text-white"
-              initial={{ opacity: 0, y: 20 }}
-              animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-              transition={{ duration: 0.8, delay: 0.3, ease }}
-            >
-              {t("description")}
-            </motion.p>
-            <motion.div
-              className="flex flex-wrap items-center justify-center gap-3 mt-5"
-              initial={{ opacity: 0, y: 20 }}
-              animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-              transition={{ duration: 0.8, delay: 0.4, ease }}
-            >
-              <Magnetic>
-              <motion.a
-                className="inline-flex items-center justify-center text-sm md:text-lg px-4 py-1 rounded-3xl font-medium shadow-md border border-lightPrimary bg-lightPrimary text-white dark:bg-white dark:text-black dark:border-white"
-                href="/resume/Navid-Jaberi-Resume-FullStack.pdf"
-                download
-                {...hoverTap}
-              >
-                <ArrowDownTrayIcon className="w-4 h-4 me-2 shrink-0" />
-                {t("cv")}
-              </motion.a>
-              </Magnetic>
-              <Magnetic>
-              <motion.button
-                className="inline-flex items-center justify-center border text-sm md:text-lg px-4 py-1 rounded-3xl bg-lightSecondary border-lightPrimary dark:bg-transparent dark:text-darkSecondary dark:border-darkSecondary"
-                onClick={contactHandler}
-                {...hoverTap}
-              >
-                {t("contact")}
-              </motion.button>
-              </Magnetic>
-            </motion.div>
-          </motion.div>
-        </div>
 
-        <div className="md:w-9/12 w-full  md:mt-0 md:flex-1 ">
-          <motion.div
-            className="md:px-12 px-3"
-            initial={{ opacity: 0, scale: 0.98 }}
-            animate={
-              ready ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.98 }
-            }
-            transition={{ duration: 1, ease }}
-          >
-            <TiltCard max={5}>
-            <Image
-              priority
-              placeholder="blur"
-              src={landingImgLight}
-              sizes="(min-width: 768px) 75vw, 100vw"
-              alt="landing"
-              onLoad={() => onHeroLoaded?.()}
-              style={
-                mounted && resolvedTheme === "dark"
-                  ? {
-                      filter: "grayscale(100%)",
-                      WebkitFilter: "grayscale(100%)",
-                    }
-                  : {}
-              }
-            />
-            </TiltCard>
-          </motion.div>
+export default function Home() {
+  const t = useTranslations("hero");
+
+  return (
+    <div className="mx-auto grid w-full max-w-7xl items-center gap-8 px-4 pb-12 pt-6 text-start text-[#271C35] dark:text-white sm:px-8 md:min-h-[min(100svh,54rem)] md:grid-cols-2 md:gap-10 md:pb-12 md:pt-28 lg:grid-cols-[2fr_3fr]">
+      <div className="min-w-0">
+        <h1 className="portfolio-name text-balance font-black leading-[1.06] text-[clamp(2.5rem,6vw,5.5rem)]">
+          {t("name")}
+        </h1>
+
+        <p className="mt-4 text-lg font-semibold text-lightPrimary dark:text-darkSecondary sm:text-xl">
+          {t("role")}
+        </p>
+        <p className="mt-1 text-sm text-lightPrimary dark:text-darkSecondary">
+          <bdi dir="ltr">{t("stack")}</bdi>
+        </p>
+        <p className="mt-2 text-xs text-black/75 dark:text-white/75 sm:text-sm">
+          {t("location")}
+        </p>
+        <p className="mt-4 max-w-prose text-sm leading-relaxed text-black dark:text-white sm:text-base">
+          {t("description")}
+        </p>
+
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Magnetic>
+            <motion.a
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-3xl border border-lightPrimary bg-lightPrimary px-4 py-2 text-sm font-medium text-white shadow-md hover:bg-darkPrimary dark:border-white dark:bg-white dark:text-black dark:hover:bg-white/90"
+              href="/resume/Navid-Jaberi-Resume-Frontend.pdf"
+              download
+              {...hoverTap}
+            >
+              <ArrowDownTrayIcon className="size-4 shrink-0" aria-hidden="true" />
+              {t("cv")}
+            </motion.a>
+          </Magnetic>
+          <Magnetic>
+            <motion.a
+              className="inline-flex min-h-11 items-center justify-center rounded-3xl border border-lightPrimary bg-lightSecondary px-4 py-2 text-sm font-medium text-lightPrimary hover:bg-white/50 dark:border-darkSecondary dark:bg-transparent dark:text-darkSecondary dark:hover:bg-white/10"
+              href="#contact"
+              {...hoverTap}
+            >
+              {t("contact")}
+            </motion.a>
+          </Magnetic>
         </div>
+      </div>
+
+      <div className="min-w-0">
+        <TiltCard max={5}>
+          <Image
+            priority
+            placeholder="blur"
+            src={landingImage}
+            sizes="(min-width: 1280px) 720px, (min-width: 1024px) 60vw, (min-width: 768px) 50vw, 100vw"
+            alt=""
+            className="h-auto w-full dark:grayscale"
+          />
+        </TiltCard>
       </div>
     </div>
   );
-};
-export default Home;
+}

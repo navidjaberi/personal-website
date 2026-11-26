@@ -1,6 +1,6 @@
 # Navid Jaberi — Personal Website
 
-My portfolio site as a full-stack engineer: who I am, where I've worked, what I build, and how to reach me.
+Portfolio of Navid Jaberi, a frontend engineer working primarily with Vue and Nuxt, with hands-on full-stack delivery experience on Golfam.
 
 **Live:** https://navidjaberi.vercel.app
 

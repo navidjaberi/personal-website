@@ -9,6 +9,28 @@ import TiltCard from "@/src/components/fx/TiltCard";
 import CountUp from "@/src/components/fx/CountUp";
 import BillboardSlot from "@/src/components/fx/BillboardSlot";
 
+const ProjectLinks = ({ links }: { links: { href: string; label: string }[] }) => {
+  const t = useTranslations("projects");
+  if (links.length === 0) return null;
+
+  return (
+    <div className="flex flex-wrap gap-3 mt-5">
+      {links.map(({ href, label }) => (
+        <Link
+          key={href}
+          href={href}
+          target="_blank"
+          rel="noopener"
+          className="inline-flex items-center gap-1 text-sm md:text-base px-4 py-1 rounded-3xl border border-lightPrimary text-lightPrimary dark:border-darkSecondary dark:text-darkSecondary hover:bg-lightPrimary/5 dark:hover:bg-white/5"
+        >
+          {t(label)}
+          <ArrowUpRightIcon className="w-4 h-4" aria-hidden="true" />
+        </Link>
+      ))}
+    </div>
+  );
+};
+
 const Projects = () => {
   const locale = useLocale();
   const t = useTranslations("projects");
@@ -59,6 +81,7 @@ const Projects = () => {
                   {project.status}
                 </p>
               )}
+              {project.featured && <ProjectLinks links={project.links} />}
               {project.billboard && (
                 <BillboardSlot
                   slides={project.billboard}
@@ -124,21 +147,7 @@ const Projects = () => {
                   </span>
                 ))}
               </div>
-              {project.links.length > 0 && (
-                <div className="flex flex-wrap gap-3 mt-5">
-                  {project.links.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      target="_blank"
-                      className="inline-flex items-center gap-1 text-sm md:text-base px-4 py-1 rounded-3xl border border-lightPrimary text-lightPrimary dark:border-darkSecondary dark:text-darkSecondary hover:bg-lightPrimary/5 dark:hover:bg-white/5"
-                    >
-                      {t(link.label)}
-                      <ArrowUpRightIcon className="w-4 h-4" />
-                    </Link>
-                  ))}
-                </div>
-              )}
+              {!project.featured && <ProjectLinks links={project.links} />}
             </TiltCard>
           </motion.div>
         ))}
