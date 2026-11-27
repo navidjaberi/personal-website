@@ -57,30 +57,11 @@ export const projectsTr = [
     ],
   },
   {
-    id: "fitplate",
-    featured: false,
-    title: "FitPlate",
-    subtitle: "Yapay zekâ destekli beslenme ve fitness paneli",
-    points: [
-      "Görsel LLM'ler (Google Gemini veya Claude API) üzerinde çalışan, fotoğraftan besin değeri çıkaran bir uygulama geliştirdim; API anahtarı olmadan çalışan bir demo modu var.",
-      "Gemini ve Claude'u ortak bir sağlayıcı arayüzünün arkasına koydum; böylece uygulamanın geri kalanı hiçbir model API'sine bağımlı değil.",
-      "Tek bir Zod şemasıyla istekleri doğruladım, arayüzü tipledim ve modelin yapılandırılmış JSON çıktısını tanımladım; API anahtarları sunucuda kalıyor.",
-    ],
-    stack: ["Next.js 16", "TypeScript", "Zod", "Gemini / Claude API"],
-    links: [
-      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
-      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
-    ],
-  },
-  {
     id: "food-corner",
     featured: false,
     title: "Food Corner",
-    subtitle: "Yemek sipariş uygulaması",
-    points: [
-      "İlk Next.js projemi yeniden yazdım; Pages Router, Redux ve Firebase'den App Router, Server Actions ve Supabase'e taşıdım.",
-      "Row Level Security ile uygulanan müşteri ve yönetici rolleri, sunucu tarafında sipariş fiyatlandırması ve lint, test ve build çalıştıran CI ekledim.",
-    ],
+    subtitle: "Yemek siparişi demosu",
+    points: ["İlk React demom. Güncel sürüm Next.js App Router ve Supabase kullanıyor."],
     stack: ["Next.js 16", "React 19", "Supabase", "GitHub Actions"],
     links: [
       { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },

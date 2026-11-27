@@ -57,30 +57,11 @@ export const projectsEn = [
     ],
   },
   {
-    id: "fitplate",
-    featured: false,
-    title: "FitPlate",
-    subtitle: "AI nutrition & fitness dashboard",
-    points: [
-      "Built a photo-to-nutrition app on vision LLMs (Google Gemini or Claude API), with a demo mode that runs without an API key.",
-      "Put Gemini and Claude behind one shared provider interface, so the rest of the app never depends on a specific model API.",
-      "Used one Zod schema to validate requests, type the UI and define the model's structured JSON output, keeping API keys on the server.",
-    ],
-    stack: ["Next.js 16", "TypeScript", "Zod", "Gemini / Claude API"],
-    links: [
-      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
-      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
-    ],
-  },
-  {
     id: "food-corner",
     featured: false,
     title: "Food Corner",
-    subtitle: "Food ordering app",
-    points: [
-      "Rebuilt my first Next.js project, moving it from Pages Router, Redux and Firebase to App Router, Server Actions and Supabase.",
-      "Added customer and admin roles enforced with Row Level Security, server-side order pricing, and CI running lint, tests and build.",
-    ],
+    subtitle: "Food ordering demo",
+    points: ["My first React demo. The current version uses the Next.js App Router and Supabase."],
     stack: ["Next.js 16", "React 19", "Supabase", "GitHub Actions"],
     links: [
       { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },

@@ -57,30 +57,11 @@ export const projectsFa = [
     ],
   },
   {
-    id: "fitplate",
-    featured: false,
-    title: "FitPlate",
-    subtitle: "داشبورد تغذیه و تناسب اندام با هوش مصنوعی",
-    points: [
-      "اپلیکیشنی ساختم که از روی عکس غذا اطلاعات تغذیه‌ای می‌دهد و روی مدل‌های بینایی (Google Gemini یا Claude API) کار می‌کند و یک حالت دمو بدون نیاز به کلید API دارد.",
-      "Gemini و Claude را پشت یک رابط مشترک قرار دادم تا بقیه‌ی اپلیکیشن به API هیچ مدل خاصی وابسته نباشد.",
-      "با یک اسکیمای Zod هم درخواست‌ها را اعتبارسنجی کردم، هم رابط کاربری را تایپ کردم و هم خروجی JSON ساختاریافته‌ی مدل را تعریف کردم؛ کلیدهای API فقط روی سرور می‌مانند.",
-    ],
-    stack: ["Next.js 16", "TypeScript", "Zod", "Gemini / Claude API"],
-    links: [
-      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
-      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
-    ],
-  },
-  {
     id: "food-corner",
     featured: false,
     title: "Food Corner",
-    subtitle: "اپلیکیشن سفارش غذا",
-    points: [
-      "اولین پروژه‌ی Next.js خودم را از نو ساختم و آن را از Pages Router، Redux و Firebase به App Router، Server Actions و Supabase منتقل کردم.",
-      "نقش‌های مشتری و ادمین را با Row Level Security پیاده کردم، قیمت سفارش را سمت سرور محاسبه کردم و CI را برای lint، تست و build راه انداختم.",
-    ],
+    subtitle: "دموی سفارش غذا",
+    points: ["اولین دموی React من. نسخهٔ فعلی با App Router در Next.js و Supabase ساخته شده است."],
     stack: ["Next.js 16", "React 19", "Supabase", "GitHub Actions"],
     links: [
       { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
