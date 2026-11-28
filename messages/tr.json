@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Navid Jaberi | Frontend Mühendisi · Vue ve Nuxt",
-    "description": "Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimi, ayrıca React/Next.js ve uygulamalı Node.js/Nitro ve PostgreSQL deneyimi."
+    "title": "Navid Jaberi | Full-Stack Mühendisi · Vue ve Nuxt",
+    "description": "Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimine sahip full-stack mühendisi. Golfam’ı Node.js/Nitro ve PostgreSQL ile teslim etti."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -19,16 +19,16 @@
   },
   "hero": {
     "name": "Navid Jaberi",
-    "role": "Frontend Mühendisi",
-    "stack": "Vue · Nuxt · React · TypeScript",
+    "role": "Full-Stack Mühendisi",
+    "stack": "Vue · Nuxt · React · Node.js · PostgreSQL",
     "location": "Tahran, İran (UTC+3:30) · Uzaktan çalışmaya açık",
-    "description": "Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Qman’da frontend geliştirmeye liderlik ettim ve Golfam’ın müşteri ve personel PWA’larını teslim ettim.",
+    "description": "Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Golfam’ı iki yüklenebilir panel, Node.js/Nitro API’leri ve PostgreSQL rezervasyon kontrolleriyle uçtan uca teslim ettim.",
     "cv": "Frontend CV’yi İndir",
     "contact": "İletişime Geç"
   },
   "about": {
     "title": "Hakkımda",
-    "description": "Ben Navid Jaberi. Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Qman’da birbirine bağlı üç Nuxt uygulamasının frontend geliştirmesine liderlik ettim. Dongi’de 50’den fazla çalışanın her gün kullandığı CRM özellikleri geliştirdim.\n\nGolfam’ın ticari platformunu tek geliştirici olarak yeniledim. Halka açık reklam panosu kataloğunu ve ayrı müşteri ve personel PWA’larını teslim ettim. Rezervasyon taleplerini ve sözleşme kaydını kolaylaştırmak için Node.js/Nitro ve PostgreSQL ile çalıştım.\n\nBirim, tarayıcı ve mutasyon testleriyle desteklenen açık kaynak Vue 3 kütüphanesi Vue Smart Loading Kit’i sürdürüyorum. Yapay zekâ araçlarıyla çalışıyor, değişiklikleri testler ve tip kontrolleriyle doğruluyorum.\n\n2022’de İslami Azad Üniversitesi’nde psikoloji lisansımı tamamladım. 2021’den beri frontend geliştirmeyi kendi kendime öğreniyorum. Farsça ana dilim. İleri düzeyde İngilizce ve temel düzeyde Türkçe konuşuyorum."
+    "description": "Ben Navid Jaberi, full-stack mühendisiyim. Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Qman’da birbirine bağlı üç Nuxt uygulamasının frontend geliştirmesine liderlik ettim. Dongi’de 50’den fazla çalışanın her gün kullandığı CRM özellikleri geliştirdim.\n\nGolfam’ın ticari platformunu tek geliştirici olarak yeniledim. Halka açık reklam panosu kataloğunu ve ayrı müşteri ve personel PWA’larını teslim ettim. Rezervasyon taleplerini ve sözleşme kaydını kolaylaştırmak için Node.js/Nitro ve PostgreSQL ile çalıştım.\n\nBirim, tarayıcı ve mutasyon testleriyle desteklenen açık kaynak Vue 3 kütüphanesi Vue Smart Loading Kit’i sürdürüyorum. Yapay zekâ araçlarıyla çalışıyor, değişiklikleri testler ve tip kontrolleriyle doğruluyorum.\n\n2022’de İslami Azad Üniversitesi’nde psikoloji lisansımı tamamladım. 2021’den beri frontend geliştirmeyi kendi kendime öğreniyorum. Farsça ana dilim. İleri düzeyde İngilizce ve temel düzeyde Türkçe konuşuyorum."
   },
   "contact": {
     "title": "İletişim",
