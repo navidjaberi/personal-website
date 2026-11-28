@@ -22,13 +22,13 @@
     "role": "Full-Stack Engineer",
     "stack": "Vue · Nuxt · React · Node.js · PostgreSQL",
     "location": "Tehran, Iran (UTC+3:30) · Open to remote",
-    "description": "I have 4+ years of professional frontend experience with Vue/Nuxt and TypeScript, plus React/Next.js. I delivered Golfam end to end, including its two installable portals, Node.js/Nitro APIs and PostgreSQL booking safeguards.",
+    "description": "I have over four years of professional frontend experience, mainly with Vue, Nuxt, and TypeScript. I enjoy working out why a task feels harder than it should and making it easier to do.",
     "cv": "Download Frontend CV",
     "contact": "Contact Me"
   },
   "about": {
     "title": "About Me",
-    "description": "I’m Navid Jaberi, a full-stack engineer with 4+ years of professional frontend experience, primarily in Vue/Nuxt and TypeScript, alongside React/Next.js. At Qman I led frontend delivery of three connected Nuxt apps. At Dongi I built CRM features used daily by 50+ employees.\n\nAs the sole developer on Golfam’s commercial platform rebuild, I delivered the public billboard catalogue and separate customer and staff PWAs. I also worked hands-on with Node.js/Nitro and PostgreSQL to simplify booking requests and contract registration.\n\nI maintain Vue Smart Loading Kit, an open-source Vue 3 library backed by unit, browser and mutation tests. I use AI coding tools and validate changes with tests and type checks.\n\nI earned a bachelor’s degree in psychology from Islamic Azad University in 2022. I’ve been teaching myself frontend development since 2021. I speak Persian (native), English (advanced) and Turkish (basic)."
+    "description": "I started teaching myself to code in 2021. My degree is in psychology, and I bring that perspective to frontend work by asking what people are trying to do and where the software gets in their way. I enjoy solving the technical problems that come up when trying to make those tasks simpler.\n\nMost of my professional work has been on the frontend. I’ve built CRM screens that help people find the right customer record and booking workflows that cut down on manual work. On Golfam, I was responsible for the whole product, including the frontend, the Node.js and PostgreSQL backend, and deployment.\n\nFood Corner was my first React project. Rebuilding it with Next.js later gave me a chance to apply what I’d learned. I built Vue Smart Loading Kit after running into a problem in production interfaces: having to recreate layouts by hand just to show a loading state. I still maintain it today."
   },
   "contact": {
     "title": "Contact",

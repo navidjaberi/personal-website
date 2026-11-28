@@ -22,13 +22,13 @@
     "role": "Full-Stack Mühendisi",
     "stack": "Vue · Nuxt · React · Node.js · PostgreSQL",
     "location": "Tahran, İran (UTC+3:30) · Uzaktan çalışmaya açık",
-    "description": "Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Golfam’ı iki yüklenebilir panel, Node.js/Nitro API’leri ve PostgreSQL rezervasyon kontrolleriyle uçtan uca teslim ettim.",
+    "description": "Ağırlıklı olarak Vue, Nuxt ve TypeScript ile dört yılı aşkın profesyonel frontend deneyimim var. Bir işin neden gereğinden zor olduğunu anlamayı ve o işi kolaylaştırmayı seviyorum.",
     "cv": "Frontend CV’yi İndir",
     "contact": "İletişime Geç"
   },
   "about": {
     "title": "Hakkımda",
-    "description": "Ben Navid Jaberi, full-stack mühendisiyim. Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Qman’da birbirine bağlı üç Nuxt uygulamasının frontend geliştirmesine liderlik ettim. Dongi’de 50’den fazla çalışanın her gün kullandığı CRM özellikleri geliştirdim.\n\nGolfam’ın ticari platformunu tek geliştirici olarak yeniledim. Halka açık reklam panosu kataloğunu ve ayrı müşteri ve personel PWA’larını teslim ettim. Rezervasyon taleplerini ve sözleşme kaydını kolaylaştırmak için Node.js/Nitro ve PostgreSQL ile çalıştım.\n\nBirim, tarayıcı ve mutasyon testleriyle desteklenen açık kaynak Vue 3 kütüphanesi Vue Smart Loading Kit’i sürdürüyorum. Yapay zekâ araçlarıyla çalışıyor, değişiklikleri testler ve tip kontrolleriyle doğruluyorum.\n\n2022’de İslami Azad Üniversitesi’nde psikoloji lisansımı tamamladım. 2021’den beri frontend geliştirmeyi kendi kendime öğreniyorum. Farsça ana dilim. İleri düzeyde İngilizce ve temel düzeyde Türkçe konuşuyorum."
+    "description": "2021’de kendi kendime kod yazmayı öğrenmeye başladım. Psikoloji mezunuyum ve bu bakış açısı frontend çalışmalarımda sorduğum soruları şekillendiriyor. İnsanlar ne yapmaya çalışıyor ve yazılım nerede işlerini zorlaştırıyor? Bu işleri basitleştirirken karşıma çıkan teknik sorunları çözmekten keyif alıyorum.\n\nProfesyonel çalışmalarımın çoğu frontend alanında oldu. İnsanların doğru müşteri kaydını bulmasına yardımcı olan CRM ekranları ve manuel işleri azaltan rezervasyon akışları geliştirdim. Golfam’da frontend, Node.js ve PostgreSQL tabanlı backend ve canlıya alma dahil ürünün tamamından sorumluydum.\n\nFood Corner ilk React projemdi. Daha sonra Next.js ile yeniden geliştirirken öğrendiklerimi uygulama fırsatı buldum. Vue Smart Loading Kit’i, canlı arayüzlerde karşılaştığım bir sorun üzerine geliştirdim. Yüklenme durumunu göstermek için sayfa düzenini elle yeniden oluşturmam gerekiyordu. Kütüphaneyi hâlâ sürdürüyorum."
   },
   "contact": {
     "title": "İletişim",
