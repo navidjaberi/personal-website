@@ -57,6 +57,21 @@ export const projectsEn = [
     ],
   },
   {
+    id: "food-corner",
+    featured: false,
+    title: "Food Corner",
+    subtitle: "Food ordering demo",
+    points: [
+      "I built the original during my internship as my first React project. I later rebuilt it with the Next.js 16 App Router, Server Actions and Supabase.",
+      "The rebuild has responsive customer and admin interfaces with dark mode. Supabase Row Level Security enforces access, and order totals are calculated on the server.",
+    ],
+    stack: ["React", "Next.js 16", "Supabase"],
+    links: [
+      { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
+      { label: "github", href: "https://github.com/navidjaberi/food-corner" },
+    ],
+  },
+  {
     id: "fitplate",
     featured: false,
     title: "FitPlate",

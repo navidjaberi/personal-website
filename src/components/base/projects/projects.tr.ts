@@ -57,6 +57,21 @@ export const projectsTr = [
     ],
   },
   {
+    id: "food-corner",
+    featured: false,
+    title: "Food Corner",
+    subtitle: "Yemek siparişi demosu",
+    points: [
+      "İlk React projemi stajım sırasında geliştirdim. Daha sonra Next.js 16 App Router, Server Actions ve Supabase ile yeniden geliştirdim.",
+      "Yeni sürüm, karanlık mod desteğiyle farklı ekranlara uyum sağlayan müşteri ve yönetici arayüzleri sunuyor. Erişim Supabase Row Level Security ile denetleniyor, sipariş toplamları sunucuda hesaplanıyor.",
+    ],
+    stack: ["React", "Next.js 16", "Supabase"],
+    links: [
+      { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
+      { label: "github", href: "https://github.com/navidjaberi/food-corner" },
+    ],
+  },
+  {
     id: "fitplate",
     featured: false,
     title: "FitPlate",

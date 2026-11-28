@@ -57,6 +57,21 @@ export const projectsFa = [
     ],
   },
   {
+    id: "food-corner",
+    featured: false,
+    title: "Food Corner",
+    subtitle: "دموی سفارش غذا",
+    points: [
+      "نسخهٔ اولیه را در دورهٔ کارآموزی به‌عنوان اولین پروژهٔ React خودم ساختم. بعداً آن را با Next.js 16 App Router، Server Actions و Supabase بازسازی کردم.",
+      "نسخهٔ جدید رابط واکنش‌گرا برای مشتری و مدیر و حالت تاریک دارد. سطح دسترسی با Row Level Security در Supabase کنترل می‌شود و مبلغ نهایی سفارش در سرور محاسبه می‌شود.",
+    ],
+    stack: ["React", "Next.js 16", "Supabase"],
+    links: [
+      { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
+      { label: "github", href: "https://github.com/navidjaberi/food-corner" },
+    ],
+  },
+  {
     id: "fitplate",
     featured: false,
     title: "FitPlate",
