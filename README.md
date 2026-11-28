@@ -1,6 +1,6 @@
-# Navid Jaberi — Personal Website
+# Navid Jaberi | Personal Website
 
-Portfolio of Navid Jaberi, a full-stack engineer with 4+ years of professional frontend experience in Vue/Nuxt and TypeScript, plus React/Next.js and hands-on backend delivery at Golfam.
+Portfolio of Navid Jaberi, a Full-Stack Engineer with 4+ years of professional frontend experience, primarily with Vue, Nuxt and TypeScript, alongside React and Next.js. It features my end-to-end work on Golfam and the open-source tools I maintain.
 
 **Live:** https://navidjaberi.vercel.app
 
