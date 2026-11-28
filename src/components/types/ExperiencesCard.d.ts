@@ -5,4 +5,5 @@ export default interface ExperiencesCardProps {
   points: string[];
   skills: string[];
   link: string;
+  projectLinks?: { demo: string; github: string };
 }

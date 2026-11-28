@@ -1,6 +1,6 @@
 # Navid Jaberi — Personal Website
 
-Portfolio of Navid Jaberi, a frontend engineer working primarily with Vue and Nuxt, with hands-on full-stack delivery experience on Golfam.
+Portfolio of Navid Jaberi, a frontend engineer with 4+ years of professional frontend experience, primarily in Vue/Nuxt and TypeScript, plus React/Next.js and hands-on full-stack delivery experience at Golfam.
 
 **Live:** https://navidjaberi.vercel.app
 

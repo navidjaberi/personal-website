@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Navid Jaberi | Frontend Engineer · Vue & Nuxt",
-    "description": "Frontend engineer with 4+ years of professional experience, primarily in Vue and Nuxt, with React, Next.js and hands-on backend work on Golfam."
+    "description": "Frontend engineer with 4+ years of professional frontend experience in Vue/Nuxt and TypeScript, plus React/Next.js and hands-on Node.js/Nitro and PostgreSQL work."
   },
   "nav": {
     "home": "Home",
@@ -20,15 +20,15 @@
   "hero": {
     "name": "Navid Jaberi",
     "role": "Frontend Engineer",
-    "stack": "Vue · Nuxt · TypeScript · React · Next.js",
+    "stack": "Vue · Nuxt · React · TypeScript",
     "location": "Tehran, Iran (UTC+3:30) · Open to remote",
-    "description": "I have 4+ years of professional frontend experience, primarily with Vue and Nuxt. I also work with React and Next.js and delivered Golfam end to end, including its Nitro and PostgreSQL backend.",
+    "description": "I have 4+ years of professional frontend experience, primarily in Vue/Nuxt and TypeScript, plus React/Next.js. I led frontend delivery at Qman and delivered Golfam’s customer and staff PWAs.",
     "cv": "Download Frontend CV",
     "contact": "Contact Me"
   },
   "about": {
     "title": "About Me",
-    "description": "I'm Navid Jaberi, a frontend engineer with 4+ years of professional experience. I work primarily with Vue, Nuxt and TypeScript and have also shipped with React and Next.js. I've built SaaS interfaces, internal tools and public websites, including on remote teams.\n\nI delivered Golfam's commercial web platform end to end, including the billboard catalogue, customer and staff interfaces, booking workflows, authentication, automated tests and deployment. This gave me hands-on experience with Node.js, Nitro and PostgreSQL, and I'm continuing to deepen my backend skills.\n\nI maintain Vue Smart Loading Kit, an open-source Vue 3 library on npm with unit, browser and mutation tests. I use AI coding tools in my workflow, review generated changes and verify them with tests and type checks.\n\nI hold a bachelor's degree in psychology. I speak Persian (native), English (advanced) and Turkish (basic)."
+    "description": "I’m Navid Jaberi, a frontend engineer with 4+ years of professional frontend experience, primarily in Vue/Nuxt and TypeScript, alongside React/Next.js. At Qman I led frontend delivery of three connected Nuxt apps. At Dongi I built CRM features used daily by 50+ employees.\n\nAs the sole developer on Golfam’s commercial platform rebuild, I delivered the public billboard catalogue and separate customer and staff PWAs. I also worked hands-on with Node.js/Nitro and PostgreSQL to simplify booking requests and contract registration.\n\nI maintain Vue Smart Loading Kit, an open-source Vue 3 library backed by unit, browser and mutation tests. I use AI coding tools and validate changes with tests and type checks.\n\nI earned a bachelor’s degree in psychology from Islamic Azad University in 2022. I’ve been teaching myself frontend development since 2021. I speak Persian (native), English (advanced) and Turkish (basic)."
   },
   "contact": {
     "title": "Contact",
@@ -56,13 +56,12 @@
   "skills": {
     "languages": "Languages",
     "frontend": "Frontend",
-    "backend": "Backend",
-    "databases": "Databases",
-    "devops": "DevOps",
+    "backend": "Backend & Data",
+    "devops": "DevOps & CI",
     "testing": "Testing",
     "web": "Web Platform",
     "ui": "UI & Styling",
-    "tooling": "Tooling",
+    "tooling": "Tools",
     "ai": "AI-Assisted Dev"
   }
 }

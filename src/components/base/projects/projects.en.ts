@@ -6,24 +6,24 @@ export const projectsEn = [
     subtitle: "Commercial billboard booking platform · sole developer",
     status: "Live in production",
     stats: [
+      { to: 150, suffix: "+", label: "billboards in the catalogue" },
+      { to: 2, label: "installable PWAs" },
       { to: 360, suffix: "+", label: "tests in CI" },
-      { from: 2250, to: 25, suffix: " ms", done: "10–25 ms", label: "server response, down from 2.25 s" },
-      { to: 89, label: "API routes" },
-      { from: 163, to: 44, label: "draw calls in the 3D hero, down from 163" },
+      { from: 163, to: 44, label: "draw calls in the measured 3D hero scene, down from 163" },
     ],
     billboard: [
-      { title: "Golfam", subtitle: "150+ billboards, rebuilt as a full-stack Nuxt 4 app" },
-      { title: "2.25 s → 10–25 ms", subtitle: "Server response time with SSR and caching" },
-      { title: "360+ tests", subtitle: "PostgreSQL prevents overlapping confirmed bookings" },
+      { title: "Golfam", subtitle: "Filterable catalogue of 150+ billboards" },
+      { title: "2 installable PWAs", subtitle: "Separate customer and staff admin portals" },
+      { title: "360+ tests in CI", subtitle: "Booking safeguards and automated tests" },
     ],
     points: [],
     caseStudy: {
       problem:
-        "Golfam needed to add online booking requests, customer accounts and a staff panel to its public billboard catalogue while preserving access to its existing WordPress pages.",
+        "Golfam wanted to reduce manual work in booking requests and contract registration while keeping its existing WordPress pages accessible.",
       built: [
-        "A Nuxt 4 and PostgreSQL platform with a public catalogue and two installable PWAs: the customer panel and staff admin.",
-        "A Node.js backend on Nitro: 89 API routes with Zod validation, SMS one-time-code and password login, revocable sessions and role-based access control.",
-        "A mobile-first RTL interface with light and dark themes, global search, a Jalali date input and a three.js 3D hero.",
+        "A server-rendered Nuxt 4 platform with a filterable public billboard catalogue and separate installable customer and staff admin PWAs.",
+        "Node.js/Nitro booking and authentication flows with Zod, SMS one-time codes, password login, revocable sessions and role-based access control.",
+        "A mobile-first RTL interface with global search, light and dark themes, a Jalali date input and a three.js hero.",
       ],
       decisions: [
         "Used a PostgreSQL exclusion constraint to prevent overlapping confirmed bookings for the same billboard face. Covered the booking flow with concurrency tests.",
@@ -31,9 +31,9 @@ export const projectsEn = [
         "Shipped on Docker Compose and Nginx, with GitHub Actions running the full test suite on every push.",
       ],
       results: [
-        "Server response time down from 2.25 s to 10–25 ms with SSR and caching (measured on a production build).",
-        "Draw calls in the 3D hero cut from 163 to 44 at the same visual detail.",
-        "360+ tests in CI over a 20-table PostgreSQL schema.",
+        "Reduced manual handling of booking requests and contract registration.",
+        "Reduced draw calls from 163 to 44 in the measured hero scene, paused rendering off-screen and supported reduced motion.",
+        "GitHub Actions CI ran 360+ tests.",
       ],
     },
     stack: ["Nuxt 4", "TypeScript", "Node.js (Nitro)", "PostgreSQL", "Zod", "Docker", "Vitest", "Playwright"],
@@ -45,27 +45,15 @@ export const projectsEn = [
     title: "Vue Smart Loading Kit",
     subtitle: "Open-source Vue 3 library",
     points: [
-      "Published and maintain an MIT-licensed Vue 3 + TypeScript library on npm: skeletons, spinners, progress bars, SmartLoader and PageProgress, SSR-safe for Nuxt.",
-      "Built a v-skeleton directive that turns real content into a matching skeleton with CSS alone: it never changes the DOM, so it works with any Vue content and causes no layout shift, verified in real-browser tests.",
-      "Designed SmartLoader so fast requests never flash and slow ones never blink, and backed the library with unit and browser tests, mutation testing and CI.",
+      "Published and continue to maintain an MIT-licensed Vue 3 and TypeScript library on npm, with Nuxt-compatible skeletons, spinners, SmartLoader and PageProgress.",
+      "Built a CSS-based v-skeleton directive to address limitations I encountered with Vuetify skeletons at Dongi and reduce manual placeholder-layout work. Verified its behavior in browser tests.",
+      "Designed SmartLoader to reduce loading flicker and backed the library with unit, browser and mutation tests in CI.",
     ],
     stack: ["Vue 3", "TypeScript", "Vitest", "Stryker", "GitHub Actions"],
     links: [
       { label: "demo", href: "https://navidjaberi.github.io/vue-smart-loading-kit/" },
       { label: "github", href: "https://github.com/navidjaberi/vue-smart-loading-kit" },
       { label: "npm", href: "https://www.npmjs.com/package/vue-smart-loading-kit" },
-    ],
-  },
-  {
-    id: "food-corner",
-    featured: false,
-    title: "Food Corner",
-    subtitle: "Food ordering demo",
-    points: ["My first React demo. The current version uses the Next.js App Router and Supabase."],
-    stack: ["Next.js 16", "React 19", "Supabase", "GitHub Actions"],
-    links: [
-      { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
-      { label: "github", href: "https://github.com/navidjaberi/food-corner" },
     ],
   },
 ];

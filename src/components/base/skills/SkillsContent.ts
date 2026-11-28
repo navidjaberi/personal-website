@@ -84,43 +84,39 @@ export const skills = [
 
 export const skillGroups = [
   {
-    id: "languages",
-    items: "TypeScript, JavaScript (ES6+), SQL, HTML5, CSS3",
-  },
-  {
     id: "frontend",
-    items: "Vue 3 (Composition & Options API), Nuxt 3/4, Pinia, Vue Router, custom Vue plugins & directives, React 19, Next.js (App Router)",
+    items: "Vue 3, Nuxt 3/4, TypeScript, React, Next.js, Pinia, Vue Router, Vue plugins and directives",
   },
   {
-    id: "backend",
-    items: "Node.js (Nitro), REST APIs, Zod validation, authentication & role-based access",
-  },
-  {
-    id: "databases",
-    items: "PostgreSQL, Drizzle ORM",
-  },
-  {
-    id: "devops",
-    items: "Docker & Docker Compose, Nginx, Linux VPS deployment, CI/CD (GitHub Actions), Let's Encrypt",
-  },
-  {
-    id: "testing",
-    items: "Vitest (unit, integration, browser mode), Playwright (E2E), Vue Test Utils, Testing Library, Stryker mutation testing",
-  },
-  {
-    id: "web",
-    items: "SSR/SSG, SPA, PWA, caching (SWR), i18n & RTL, accessibility, Core Web Vitals, technical SEO (Schema.org)",
+    id: "languages",
+    items: "JavaScript, TypeScript, HTML, CSS, SQL",
   },
   {
     id: "ui",
-    items: "Tailwind CSS, shadcn/vue, Vuetify, Quasar, Sass/SCSS, three.js, Figma handoff",
+    items: "Tailwind CSS, Vuetify, Quasar, shadcn/vue, Sass/SCSS, three.js, Figma handoff",
+  },
+  {
+    id: "web",
+    items: "SSR/SSG, SPA, PWA, caching, i18n & RTL, accessibility, Core Web Vitals, technical SEO",
+  },
+  {
+    id: "testing",
+    items: "Vitest, Playwright, Vue Test Utils, Testing Library, Stryker mutation testing",
+  },
+  {
+    id: "backend",
+    items: "Node.js/Nitro, REST APIs, PostgreSQL, Drizzle ORM, Zod, sessions, RBAC",
+  },
+  {
+    id: "devops",
+    items: "Docker, Docker Compose, Nginx, Linux VPS, GitHub Actions CI/CD",
   },
   {
     id: "tooling",
-    items: "Vite, Git (GitHub, GitLab), ESLint, npm publishing",
+    items: "Vite, Git, ESLint, npm publishing",
   },
   {
     id: "ai",
-    items: "Claude Code, OpenAI Codex, GitHub Copilot; LLM APIs (Claude, Gemini)",
+    items: "Claude Code, OpenAI Codex, GitHub Copilot; Claude & Gemini APIs",
   },
 ];

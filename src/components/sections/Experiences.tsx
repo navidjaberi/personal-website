@@ -59,6 +59,7 @@ const Experiences = () => {
                 points={i.points}
                 skills={i.skills}
                 link={i.link}
+                projectLinks={i.projectLinks}
               />
             </div>
           ))}

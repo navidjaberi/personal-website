@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Navid Jaberi | Frontend Mühendisi · Vue ve Nuxt",
-    "description": "Ağırlıklı olarak Vue ve Nuxt ile 4 yılı aşkın profesyonel deneyime sahip frontend mühendisi. React ve Next.js deneyimi ve Golfam projesinde uygulamalı backend tecrübesi."
+    "description": "Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimi, ayrıca React/Next.js ve uygulamalı Node.js/Nitro ve PostgreSQL deneyimi."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -20,15 +20,15 @@
   "hero": {
     "name": "Navid Jaberi",
     "role": "Frontend Mühendisi",
-    "stack": "Vue · Nuxt · TypeScript · React · Next.js",
+    "stack": "Vue · Nuxt · React · TypeScript",
     "location": "Tahran, İran (UTC+3:30) · Uzaktan çalışmaya açık",
-    "description": "Ağırlıklı olarak Vue ve Nuxt ile 4 yılı aşkın profesyonel frontend deneyimim var. React ve Next.js ile de çalışıyorum. Golfam’ı Nitro ve PostgreSQL tabanlı backend dahil uçtan uca teslim ettim.",
+    "description": "Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Qman’da frontend geliştirmeye liderlik ettim ve Golfam’ın müşteri ve personel PWA’larını teslim ettim.",
     "cv": "Frontend CV’yi İndir",
     "contact": "İletişime Geç"
   },
   "about": {
     "title": "Hakkımda",
-    "description": "Ben Navid Jaberi. 4 yılı aşkın profesyonel deneyime sahip bir frontend mühendisiyim. Ağırlıklı olarak Vue, Nuxt ve TypeScript ile çalışıyorum. React ve Next.js ile de projeler yayınladım. SaaS arayüzleri, kurum içi araçlar ve halka açık web siteleri geliştirdim. Bu işlerin bir kısmını uzaktan çalışan ekiplerle yaptım.\n\nGolfam’ın ticari web platformunu uçtan uca teslim ettim. Buna reklam panosu kataloğu, müşteri ve personel arayüzleri, rezervasyon akışları, kimlik doğrulama, otomatik testler ve canlıya alma dahildi. Bu projede Node.js, Nitro ve PostgreSQL ile uygulamalı deneyim kazandım ve backend becerilerimi geliştirmeye devam ediyorum.\n\nnpm’de yayınlanan açık kaynak Vue 3 kütüphanesi Vue Smart Loading Kit’i sürdürüyorum. Kütüphanede birim, tarayıcı ve mutasyon testleri var. Geliştirme sürecimde yapay zekâ araçları kullanıyor, üretilen değişiklikleri gözden geçirip testler ve tip kontrolleriyle doğruluyorum.\n\nPsikoloji alanında lisans derecem var. Farsça ana dilim, ileri düzeyde İngilizce ve temel düzeyde Türkçe konuşuyorum."
+    "description": "Ben Navid Jaberi. Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimim var. React/Next.js ile de çalışıyorum. Qman’da birbirine bağlı üç Nuxt uygulamasının frontend geliştirmesine liderlik ettim. Dongi’de 50’den fazla çalışanın her gün kullandığı CRM özellikleri geliştirdim.\n\nGolfam’ın ticari platformunu tek geliştirici olarak yeniledim. Halka açık reklam panosu kataloğunu ve ayrı müşteri ve personel PWA’larını teslim ettim. Rezervasyon taleplerini ve sözleşme kaydını kolaylaştırmak için Node.js/Nitro ve PostgreSQL ile çalıştım.\n\nBirim, tarayıcı ve mutasyon testleriyle desteklenen açık kaynak Vue 3 kütüphanesi Vue Smart Loading Kit’i sürdürüyorum. Yapay zekâ araçlarıyla çalışıyor, değişiklikleri testler ve tip kontrolleriyle doğruluyorum.\n\n2022’de İslami Azad Üniversitesi’nde psikoloji lisansımı tamamladım. 2021’den beri frontend geliştirmeyi kendi kendime öğreniyorum. Farsça ana dilim. İleri düzeyde İngilizce ve temel düzeyde Türkçe konuşuyorum."
   },
   "contact": {
     "title": "İletişim",
@@ -56,9 +56,8 @@
   "skills": {
     "languages": "Diller",
     "frontend": "Frontend",
-    "backend": "Backend",
-    "databases": "Veritabanları",
-    "devops": "DevOps",
+    "backend": "Backend ve Veri",
+    "devops": "DevOps ve CI",
     "testing": "Test",
     "web": "Web Platformu",
     "ui": "Arayüz ve Stil",

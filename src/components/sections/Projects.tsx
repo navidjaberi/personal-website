@@ -101,7 +101,6 @@ const Projects = () => {
                           from={stat.from}
                           to={stat.to}
                           suffix={stat.suffix}
-                          done={stat.done}
                           locale={locale}
                         />
                       </p>

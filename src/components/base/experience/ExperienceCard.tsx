@@ -12,9 +12,11 @@ const ExperiencesCard: React.FC<ExperiencesCardProps> = ({
   points,
   skills,
   link,
+  projectLinks,
 }) => {
   const locale = useLocale();
   const t = useTranslations("experiences");
+  const tProjects = useTranslations("projects");
   const [expanded, setExpanded] = useState(false);
   return (
     <motion.div
@@ -55,6 +57,22 @@ const ExperiencesCard: React.FC<ExperiencesCardProps> = ({
           >
             {expanded ? t("less") : t("more")}
           </button>
+        )}
+        {projectLinks && (
+          <div className="mt-3 flex flex-wrap gap-3">
+            {Object.entries(projectLinks).map(([label, href]) => (
+              <Link
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-1 text-sm text-lightPrimary underline-offset-4 hover:underline dark:text-darkSecondary"
+              >
+                {tProjects(label)}
+                <ArrowUpRightIcon className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
         )}
         <div>
           {skills.map((i) => (
