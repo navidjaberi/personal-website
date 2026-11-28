@@ -56,4 +56,20 @@ export const projectsFa = [
       { label: "npm", href: "https://www.npmjs.com/package/vue-smart-loading-kit" },
     ],
   },
+  {
+    id: "fitplate",
+    featured: false,
+    title: "FitPlate",
+    subtitle: "نمونهٔ آزمایشی تغذیه و تناسب اندام، ساخته‌شده با ابزارهای هوش مصنوعی",
+    points: [
+      "در مسیر ثبت غذا از روی عکس، برآورد ارزش غذایی را می‌بینید، اندازهٔ وعده را تنظیم می‌کنید و بعد از حذف موارد اضافی، وعده را ثبت می‌کنید.",
+      "حالت دمو بدون کلید API دادهٔ نمونه نشان می‌دهد. برای تحلیل عکس واقعی می‌توان Gemini یا Claude را پیکربندی کرد.",
+      "داشبورد هدف کالری و درشت‌مغذی‌ها، تاریخچهٔ وعده‌ها و روند پیشرفت را به انگلیسی و فارسی، با پشتیبانی از راست‌به‌چپ، نشان می‌دهد.",
+    ],
+    stack: ["Next.js 16", "React 19", "TypeScript", "Zustand", "Zod"],
+    links: [
+      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
+      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
+    ],
+  },
 ];

@@ -56,4 +56,20 @@ export const projectsTr = [
       { label: "npm", href: "https://www.npmjs.com/package/vue-smart-loading-kit" },
     ],
   },
+  {
+    id: "fitplate",
+    featured: false,
+    title: "FitPlate",
+    subtitle: "Yapay zekâ araçlarıyla oluşturulan beslenme ve fitness prototipi",
+    points: [
+      "Yemek fotoğrafından tahmini besin değerlerini görüntüleyebilir, porsiyonları ayarlayabilir, öğeleri çıkarabilir ve öğünü kaydedebilirsiniz.",
+      "Demo modu API anahtarı olmadan örnek öğünler gösterir. Yapılandırıldığında fotoğraf analizi için Gemini veya Claude kullanılabilir.",
+      "Panel, kalori ve makro besin hedeflerini, öğün geçmişini ve ilerlemeyi İngilizce ve Farsça gösterir. Sağdan sola düzeni destekler.",
+    ],
+    stack: ["Next.js 16", "React 19", "TypeScript", "Zustand", "Zod"],
+    links: [
+      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
+      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
+    ],
+  },
 ];

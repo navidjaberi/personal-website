@@ -56,4 +56,20 @@ export const projectsEn = [
       { label: "npm", href: "https://www.npmjs.com/package/vue-smart-loading-kit" },
     ],
   },
+  {
+    id: "fitplate",
+    featured: false,
+    title: "FitPlate",
+    subtitle: "AI-generated nutrition and fitness prototype",
+    points: [
+      "Explore the photo-to-meal flow: see an estimated breakdown, adjust portions, remove items and log the meal.",
+      "Demo mode returns sample meals without an API key. Photo analysis can use Gemini or Claude when configured.",
+      "The dashboard shows calorie and macro targets, meal history and progress in English and Persian, with RTL support.",
+    ],
+    stack: ["Next.js 16", "React 19", "TypeScript", "Zustand", "Zod"],
+    links: [
+      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
+      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
+    ],
+  },
 ];
