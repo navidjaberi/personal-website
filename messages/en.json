@@ -28,7 +28,7 @@
   },
   "about": {
     "title": "About Me",
-    "description": "I started teaching myself to code in 2021. My degree is in psychology, and I bring that perspective to frontend work by asking what people are trying to do and where the software gets in their way. I enjoy solving the technical problems that come up when trying to make those tasks simpler.\n\nMost of my professional work has been on the frontend. I’ve built CRM screens that help people find the right customer record and booking workflows that cut down on manual work. On Golfam, I was responsible for the whole product, including the frontend, the Node.js and PostgreSQL backend, and deployment.\n\nFood Corner was my first React project. Rebuilding it with Next.js later gave me a chance to apply what I’d learned. I built Vue Smart Loading Kit after running into a problem in production interfaces: having to recreate layouts by hand just to show a loading state. I still maintain it today."
+    "description": "I started teaching myself to code in 2021. One of my favourite parts of learning is going back to something I used to find difficult and seeing what I’d do differently now. I enjoy sitting with a problem long enough to understand why it’s difficult. The moment I can explain it in plain language is usually when I know I’ve learned something.\n\nI studied psychology, and I’m curious about how people make sense of things they’re seeing for the first time. When I open a site to get something done, I notice the moments when I have to stop and figure out what to do next. Those are the moments I like working on. It’s satisfying to solve a difficult technical problem and have the person using the software simply get on with their day."
   },
   "contact": {
     "title": "Contact",
