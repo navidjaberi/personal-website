@@ -1,11 +1,11 @@
 export const experiencesTr = [
   {
     id: 7,
-    title: "Full-Stack Geliştirici — Golfam",
+    title: "Full-Stack Geliştirici · Golfam",
     date: "Eylül 2026 – Günümüz",
     type: "Serbest",
     points: [
-      "Tek geliştirici olarak Golfam’ın WordPress/WooCommerce platformunu Nuxt 4 ile yeniledim. 150’den fazla panoyu içeren filtrelenebilir katalog ve iki yüklenebilir müşteri ve personel PWA’sı, rezervasyon talepleri ve sözleşme kaydındaki manuel işleri azalttı.",
+      "Tek geliştirici olarak Golfam’ın WordPress/WooCommerce platformunu Nuxt 4 ile yeniledim. Platformda 150’den fazla panoyu içeren filtrelenebilir bir katalog ve müşterilerle personel için ayrı, yüklenebilir PWA’lar bulunuyor. Rezervasyon ve sözleşme iş akışlarının şekillenmesine katkıda bulundum ve manuel koordinasyonu azaltmak için bu akışları geliştirdim.",
       "Genel arama, açık ve koyu tema ve Celali takvimli tarih girişi olan mobil öncelikli RTL paneller geliştirdim. Ölçülen three.js hero sahnesinde draw call sayısını 163’ten 44’e indirdim, ekran dışı çizimi durdurdum ve azaltılmış hareketi destekledim.",
       "Rezervasyon ve kimlik doğrulama akışlarını Node.js/Nitro üzerinde Zod doğrulaması, tek kullanımlık SMS kodu, parola, iptal edilebilir oturumlar ve rol tabanlı erişimle geliştirdim.",
       "Aynı reklam panosu yüzeyinde onaylanmış rezervasyonların çakışmasını PostgreSQL exclusion constraint ile önledim ve eşzamanlı rezervasyon senaryolarını test ettim.",
@@ -16,7 +16,7 @@ export const experiencesTr = [
   },
   {
     id: 5,
-    title: "Frontend Geliştirici — Dongi",
+    title: "Frontend Geliştirici · Dongi",
     date: "Kasım 2025 – Mayıs 2026",
     type: "Tam zamanlı · Uzaktan",
     points: [
@@ -29,11 +29,11 @@ export const experiencesTr = [
   },
   {
     id: 4,
-    title: "Frontend Geliştirici — Qman",
+    title: "Frontend Geliştirici · Qman",
     date: "Temmuz 2024 – Haziran 2026",
     type: "Yarı zamanlı · Hibrit",
     points: [
-      "Dijital menü SaaS ürünü için birbirine bağlı üç Nuxt 3 uygulamasının frontend geliştirmesine liderlik ettim: genel site, yönetim paneli ve işletme sahibi paneli.",
+      "Dijital menü SaaS ürünü için birbirine bağlı üç Nuxt 3 uygulamasının frontend geliştirmesini üstlendim: genel site, yönetim paneli ve işletme sahibi paneli.",
       "Üç uygulamada frontend kodu yazıp inceledim, API ve veri akışlarını backend geliştiricisiyle koordine ettim, Figma tasarımlarını arayüz akışlarına dönüştürdüm ve proje yöneticisiyle teslimatı planladım.",
       "Her işletmenin ayrı alan adındaki genel menüsüne güncellemeler yayımlayan TypeScript ve Pinia tabanlı bir PWA menü editörü geliştirdim.",
     ],
@@ -42,7 +42,7 @@ export const experiencesTr = [
   },
   {
     id: 3,
-    title: "Serbest Frontend Geliştirici — Mizooni",
+    title: "Serbest Frontend Geliştirici · Mizooni",
     date: "Mart 2024 – Haziran 2024",
     type: "Yarı zamanlı · Uzaktan",
     points: [
@@ -53,7 +53,7 @@ export const experiencesTr = [
   },
   {
     id: 2,
-    title: "Frontend Geliştirici — Asia Salamat",
+    title: "Frontend Geliştirici · Asia Salamat",
     date: "Mayıs 2023 – Ocak 2024",
     type: "Tam zamanlı · Ofiste",
     points: [

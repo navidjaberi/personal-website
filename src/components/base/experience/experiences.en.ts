@@ -1,11 +1,11 @@
 export const experiencesEn = [
   {
     id: 7,
-    title: "Full-Stack Developer — Golfam",
+    title: "Full-Stack Developer · Golfam",
     date: "Sep 2026 – Present",
     type: "Freelance",
     points: [
-      "Rebuilt Golfam’s WordPress/WooCommerce platform in Nuxt 4 as the sole developer. The filterable catalogue of 150+ billboards and two installable PWAs for customers and staff reduced manual handling of booking requests and contract registration.",
+      "Rebuilt Golfam’s WordPress/WooCommerce platform in Nuxt 4 as the sole developer, with a filterable catalogue of 150+ billboards and separate installable PWAs for customers and staff. Helped shape the booking and contract workflows, then built them to reduce manual coordination.",
       "Built mobile-first RTL portals with global search, light and dark themes, and a Jalali date input. Reduced draw calls from 163 to 44 in the measured three.js hero scene, paused rendering off-screen and supported reduced motion.",
       "Implemented Node.js/Nitro flows for booking and authentication with Zod validation, SMS one-time codes, password login, revocable sessions and role-based access control.",
       "Implemented a PostgreSQL exclusion constraint to prevent overlapping confirmed bookings for the same billboard face and tested concurrent booking scenarios.",
@@ -16,7 +16,7 @@ export const experiencesEn = [
   },
   {
     id: 5,
-    title: "Frontend Developer — Dongi",
+    title: "Frontend Developer · Dongi",
     date: "Nov 2025 – May 2026",
     type: "Full-time · Remote",
     points: [
@@ -29,11 +29,11 @@ export const experiencesEn = [
   },
   {
     id: 4,
-    title: "Frontend Developer — Qman",
+    title: "Frontend Developer · Qman",
     date: "Jul 2024 – Jun 2026",
     type: "Part-time · Hybrid",
     points: [
-      "Led frontend development of three connected Nuxt 3 apps for a digital-menu SaaS: public site, admin panel and owner dashboard.",
+      "Owned frontend implementation across three connected Nuxt 3 apps for a digital-menu SaaS: the public site, admin panel and owner dashboard.",
       "Implemented and reviewed frontend code across the three apps, coordinated API and data flows with the backend developer, translated Figma designs into UI flows and planned delivery with a project manager.",
       "Built a TypeScript/Pinia PWA menu editor that publishes updates to each venue’s public menu on a separate domain.",
     ],
@@ -42,7 +42,7 @@ export const experiencesEn = [
   },
   {
     id: 3,
-    title: "Freelance Frontend Developer — Mizooni",
+    title: "Freelance Frontend Developer · Mizooni",
     date: "Mar 2024 – Jun 2024",
     type: "Part-time · Remote",
     points: [
@@ -53,7 +53,7 @@ export const experiencesEn = [
   },
   {
     id: 2,
-    title: "Frontend Developer — Asia Salamat",
+    title: "Frontend Developer · Asia Salamat",
     date: "May 2023 – Jan 2024",
     type: "Full-time · On-site",
     points: [

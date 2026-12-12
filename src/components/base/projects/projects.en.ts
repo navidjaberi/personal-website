@@ -19,7 +19,7 @@ export const projectsEn = [
     points: [],
     caseStudy: {
       problem:
-        "Golfam wanted to reduce manual work in booking requests and contract registration while keeping its existing WordPress pages accessible.",
+        "Golfam wanted to reduce manual work in booking requests and contract registration while keeping its existing WordPress pages accessible. I helped shape the booking and contract workflows before building them into the platform.",
       built: [
         "A server-rendered Nuxt 4 platform with a filterable public billboard catalogue and separate installable customer and staff admin PWAs.",
         "Node.js/Nitro booking and authentication flows with Zod, SMS one-time codes, password login, revocable sessions and role-based access control.",
@@ -43,9 +43,9 @@ export const projectsEn = [
     id: "vue-smart-loading-kit",
     featured: false,
     title: "Vue Smart Loading Kit",
-    subtitle: "Open-source Vue 3 library",
+    subtitle: "Creator & Maintainer · Open-source Vue 3 library",
     points: [
-      "Published and continue to maintain an MIT-licensed Vue 3 and TypeScript library on npm, with Nuxt-compatible skeletons, spinners, SmartLoader and PageProgress.",
+      "I created and maintain this MIT-licensed Vue 3 and TypeScript library, available on npm. It includes Nuxt-compatible skeletons, spinners, SmartLoader and PageProgress.",
       "Built a CSS-based v-skeleton directive to address limitations I encountered with Vuetify skeletons at Dongi and reduce manual placeholder-layout work. Verified its behavior in browser tests.",
       "Designed SmartLoader to reduce loading flicker and backed the library with unit, browser and mutation tests in CI.",
     ],
@@ -69,22 +69,6 @@ export const projectsEn = [
     links: [
       { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
       { label: "github", href: "https://github.com/navidjaberi/food-corner" },
-    ],
-  },
-  {
-    id: "fitplate",
-    featured: false,
-    title: "FitPlate",
-    subtitle: "AI-generated nutrition and fitness prototype",
-    points: [
-      "Explore the photo-to-meal flow: see an estimated breakdown, adjust portions, remove items and log the meal.",
-      "Demo mode returns sample meals without an API key. Photo analysis can use Gemini or Claude when configured.",
-      "The dashboard shows calorie and macro targets, meal history and progress in English and Persian, with RTL support.",
-    ],
-    stack: ["Next.js 16", "React 19", "TypeScript", "Zustand", "Zod"],
-    links: [
-      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
-      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
     ],
   },
 ];

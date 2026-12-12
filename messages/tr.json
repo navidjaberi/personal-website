@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Navid Jaberi | Full-Stack Mühendisi · Vue ve Nuxt",
-    "description": "Ağırlıklı olarak Vue/Nuxt ve TypeScript ile 4 yılı aşkın profesyonel frontend deneyimine sahip full-stack mühendisi. Golfam’ı Node.js/Nitro ve PostgreSQL ile teslim etti."
+    "title": "Navid Jaberi | Yazılım Mühendisi · Vue ve Nuxt",
+    "description": "Ağırlıklı olarak Vue, Nuxt ve TypeScript ile dört yılı aşkın profesyonel frontend deneyimine sahip yazılım mühendisi. Node.js ve PostgreSQL ile ürün iş akışları geliştirdim."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -19,21 +19,21 @@
   },
   "hero": {
     "name": "Navid Jaberi",
-    "role": "Full-Stack Mühendisi",
-    "stack": "Vue · Nuxt · React · Node.js · PostgreSQL",
-    "location": "Tahran, İran (UTC+3:30) · Uzaktan çalışmaya açık",
-    "description": "Ağırlıklı olarak Vue, Nuxt ve TypeScript ile dört yılı aşkın profesyonel frontend deneyimim var. Bir işin neden gereğinden zor olduğunu anlamayı ve o işi kolaylaştırmayı seviyorum.",
+    "role": "Yazılım Mühendisi",
+    "stack": "Vue.js · Nuxt · TypeScript · React · Next.js",
+    "location": "Karaj, İran (UTC+3:30)",
+    "description": "Web geliştirmede beş yıllık deneyimim var. Bunun dört yılı aşkın kısmı profesyonel frontend rollerinde geçti. Golfam’da Node.js, Nitro ve PostgreSQL ile rezervasyon ve kimlik doğrulama akışları da geliştirdim.",
     "cv": "Frontend CV’yi İndir",
     "contact": "İletişime Geç"
   },
   "about": {
     "title": "Hakkımda",
-    "description": "2021’de kendi kendime kod yazmayı öğrenmeye başladım. Öğrenmenin en sevdiğim yanlarından biri, eskiden zorlandığım bir şeye dönüp bugün neyi farklı yapacağımı görmek. Bir sorunun neden zor olduğunu anlayana kadar üzerinde düşünmeyi seviyorum. Onu sade bir dille anlatabildiğimde genellikle bir şeyler öğrendiğimi anlıyorum.\n\nPsikoloji okudum. İnsanların ilk kez karşılaştıkları bir şeyi nasıl anlamlandırdıklarını merak ediyorum. Bir işimi halletmek için bir siteye girdiğimde, sırada ne yapmam gerektiğini anlamak için duraksadığım anları fark ediyorum. Üzerinde çalışmayı sevdiğim şey tam da bu anlar. Zor bir teknik sorunu çözmek ve yazılımı kullanan kişinin işini rahatça halledip gününe devam edebilmesi beni mutlu ediyor."
+    "description": "2021’de kendi kendime kod yazmayı öğrenmeye başladım. Psikoloji lisans mezunuyum. Bir siteyi kullanırken durup sırada ne yapmam gerektiğini düşünmek zorunda kaldığım anları fark ederim. Neden duraksadığımı anlamayı seviyorum. Bazen küçük bir ayrıntı, birinin işini çok daha kolay hâle getirebilir.\n\nEkip henüz ne geliştireceğine karar verirken konuşmaya katılmayı seviyorum. İnsanların bugün işlerini nasıl yaptığını öğrenmek, işleri neyin kolaylaştıracağını ekipçe tartışmak ve geliştirdiğimiz ürünü kullanmaya başlayana kadar sürecin içinde kalmak hoşuma gidiyor. Golfam’da rezervasyon talepleri ve sözleşme kaydı süreçlerinin şekillenmesine katkıda bulundum, ardından bu iş akışlarını geliştirdim.\n\nÇoğu gün yapay zekâ araçları kullanıyor, ürettikleri kodu inceliyor ve test ediyorum. Node.js öğrenmeye devam ediyorum ve geliştirdiğim arayüzlerin arkasındaki sistemleri tasarlama konusunda daha fazla deneyim kazanmak istiyorum."
   },
   "contact": {
     "title": "İletişim",
     "thanks": "Ziyaret ettiğiniz için teşekkürler!",
-    "description": "Uluslararası ekiplerde uzaktan Frontend Mühendisi olarak veya frontend ağırlıklı Full-Stack ya da Ürün Mühendisi rollerinde çalışmaya açığım. Bana e-posta veya LinkedIn üzerinden ulaşabilirsiniz.",
+    "description": "Frontend, full-stack ve ürün mühendisliği rollerinin yanı sıra Node.js deneyimimi geliştirebileceğim backend rolleriyle de ilgileniyorum. Bana e-posta veya LinkedIn üzerinden ulaşabilirsiniz.",
     "cvFullStack": "Full-Stack CV",
     "cvFrontend": "Frontend CV"
   },

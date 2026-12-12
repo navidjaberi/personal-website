@@ -52,13 +52,13 @@ export async function generateMetadata({
         .filter(([key]) => key !== locale)
         .map(([, value]) => value),
       type: "website",
-      images: ["/img/landing.jpg"],
+      images: ["/img/social-preview.jpg"],
     },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
-      images: ["/img/landing.jpg"],
+      images: ["/img/social-preview.jpg"],
     },
   };
 }

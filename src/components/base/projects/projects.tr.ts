@@ -19,7 +19,7 @@ export const projectsTr = [
     points: [],
     caseStudy: {
       problem:
-        "Golfam, eski WordPress sayfalarına erişimi korurken rezervasyon talepleri ve sözleşme kaydındaki manuel işleri azaltmak istiyordu.",
+        "Golfam, eski WordPress sayfalarına erişimi korurken rezervasyon talepleri ve sözleşme kaydındaki manuel işleri azaltmak istiyordu. Rezervasyon ve sözleşme iş akışlarının şekillenmesine katkıda bulundum, ardından bunları platforma ekledim.",
       built: [
         "Sunucu tarafında render edilen Nuxt 4 platformu, filtrelenebilir genel katalog ve ayrı yüklenebilir müşteri ve personel PWA’ları.",
         "Zod doğrulaması, tek kullanımlık SMS kodu, parola, iptal edilebilir oturumlar ve rol tabanlı erişim içeren Node.js/Nitro rezervasyon ve kimlik doğrulama akışları.",
@@ -43,9 +43,9 @@ export const projectsTr = [
     id: "vue-smart-loading-kit",
     featured: false,
     title: "Vue Smart Loading Kit",
-    subtitle: "Açık kaynak Vue 3 kütüphanesi",
+    subtitle: "Geliştirici ve Bakım Sorumlusu · Açık kaynak Vue 3 kütüphanesi",
     points: [
-      "Nuxt uyumlu skeleton’lar, spinner’lar, SmartLoader ve PageProgress sunan MIT lisanslı Vue 3 ve TypeScript kütüphanesini npm’de yayımladım ve sürdürüyorum.",
+      "npm’de yayımladığım bu MIT lisanslı Vue 3 ve TypeScript kütüphanesini ben geliştirdim ve sürdürüyorum. Kütüphane, Nuxt uyumlu skeleton’lar ve spinner’ların yanı sıra SmartLoader ve PageProgress sunuyor.",
       "Dongi’de Vuetify skeleton’larıyla karşılaştığım sınırlamaları gidermek ve yer tutucuları elle yerleştirme işini azaltmak için CSS tabanlı v-skeleton direktifini geliştirdim. Davranışı tarayıcı testleriyle doğruladım.",
       "SmartLoader’ı yükleme sırasında oluşan titremeyi azaltmak için tasarladım. Kütüphaneyi CI’da birim, tarayıcı ve mutasyon testleriyle destekledim.",
     ],
@@ -69,22 +69,6 @@ export const projectsTr = [
     links: [
       { label: "demo", href: "https://food-corner-beta-gray.vercel.app" },
       { label: "github", href: "https://github.com/navidjaberi/food-corner" },
-    ],
-  },
-  {
-    id: "fitplate",
-    featured: false,
-    title: "FitPlate",
-    subtitle: "Yapay zekâ araçlarıyla oluşturulan beslenme ve fitness prototipi",
-    points: [
-      "Yemek fotoğrafından tahmini besin değerlerini görüntüleyebilir, porsiyonları ayarlayabilir, öğeleri çıkarabilir ve öğünü kaydedebilirsiniz.",
-      "Demo modu API anahtarı olmadan örnek öğünler gösterir. Yapılandırıldığında fotoğraf analizi için Gemini veya Claude kullanılabilir.",
-      "Panel, kalori ve makro besin hedeflerini, öğün geçmişini ve ilerlemeyi İngilizce ve Farsça gösterir. Sağdan sola düzeni destekler.",
-    ],
-    stack: ["Next.js 16", "React 19", "TypeScript", "Zustand", "Zod"],
-    links: [
-      { label: "demo", href: "https://fitplate-neon.vercel.app/" },
-      { label: "github", href: "https://github.com/navidjaberi/fitplate" },
     ],
   },
 ];

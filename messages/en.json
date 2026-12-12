@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Navid Jaberi | Full-Stack Engineer · Vue & Nuxt",
-    "description": "Full-stack engineer with 4+ years of professional frontend experience, primarily with Vue/Nuxt and TypeScript. Delivered Golfam with Node.js/Nitro and PostgreSQL."
+    "title": "Navid Jaberi | Software Engineer · Vue & Nuxt",
+    "description": "Software engineer with 4+ years in professional frontend roles, mainly with Vue, Nuxt and TypeScript. Built product workflows with Node.js and PostgreSQL."
   },
   "nav": {
     "home": "Home",
@@ -19,21 +19,21 @@
   },
   "hero": {
     "name": "Navid Jaberi",
-    "role": "Full-Stack Engineer",
-    "stack": "Vue · Nuxt · React · Node.js · PostgreSQL",
-    "location": "Tehran, Iran (UTC+3:30) · Open to remote",
-    "description": "I have over four years of professional frontend experience, mainly with Vue, Nuxt, and TypeScript. I enjoy working out why a task feels harder than it should and making it easier to do.",
+    "role": "Software Engineer",
+    "stack": "Vue.js · Nuxt · TypeScript · React · Next.js",
+    "location": "Karaj, Iran (UTC+3:30)",
+    "description": "I have five years of web development experience, including over four years in professional frontend roles. At Golfam, I also built booking and authentication workflows with Node.js, Nitro and PostgreSQL.",
     "cv": "Download Frontend CV",
     "contact": "Contact Me"
   },
   "about": {
     "title": "About Me",
-    "description": "I started teaching myself to code in 2021. One of my favourite parts of learning is going back to something I used to find difficult and seeing what I’d do differently now. I enjoy sitting with a problem long enough to understand why it’s difficult. The moment I can explain it in plain language is usually when I know I’ve learned something.\n\nI studied psychology, and I’m curious about how people make sense of things they’re seeing for the first time. When I open a site to get something done, I notice the moments when I have to stop and figure out what to do next. Those are the moments I like working on. It’s satisfying to solve a difficult technical problem and have the person using the software simply get on with their day."
+    "description": "I started teaching myself to code in 2021, and I have a bachelor’s degree in psychology. When I use a site, I tend to notice the moments when I have to stop and figure out what to do next. I like getting to the bottom of why that happens. Sometimes a small detail makes all the difference to someone trying to get a job done.\n\nI like joining the conversation while the team is still figuring out what to build. I enjoy finding out how people do the work today, talking through what would make it easier, and staying involved until they can use what we’ve built. At Golfam, that meant helping shape how booking requests and contracts are handled, then building those workflows.\n\nI use AI tools most days and review and test the code they produce. I’m still studying Node.js and want to get better at designing the systems behind the interfaces I build."
   },
   "contact": {
     "title": "Contact",
     "thanks": "Thanks for visiting!",
-    "description": "I'm open to international remote Frontend Engineer roles and frontend-focused Full-Stack or Product Engineer roles. You can reach me by email or on LinkedIn.",
+    "description": "I’m interested in frontend, full-stack and product engineering roles, as well as backend roles where I can build on my Node.js experience. You can reach me by email or on LinkedIn.",
     "cvFullStack": "Full-Stack CV",
     "cvFrontend": "Frontend CV"
   },
